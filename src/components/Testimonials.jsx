@@ -6,7 +6,7 @@ import { TESTIMONIALS } from '../data/testimonials.js'
 
 export default function Testimonials() {
   return (
-    <section id="testimonials" className="mt-28 lg:mt-36">
+    <section id="testimonials" className="mt-16 sm:mt-20 lg:mt-36">
       <div className="wrap">
         <SectionHeading
           eyebrow="Testimonials"

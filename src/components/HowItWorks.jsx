@@ -5,13 +5,12 @@ import { STEPS } from '../data/steps.js'
 
 export default function HowItWorks() {
   return (
-    <section id="how-it-works" className="relative mt-28 scroll-mt-24 lg:mt-36">
+    <section id="how-it-works" className="relative mt-16 scroll-mt-24 sm:mt-20 lg:mt-36">
       <div className="wrap">
         <SectionHeading
           eyebrow="How It Works"
           title="From Sign-Up To First Insight In 4 Steps"
           lead="No jargon, no paperwork, no steep learning curve. Get a working setup in the time it takes to make a coffee."
-          titleClassName="font-sans font-bold tracking-[-0.03em]"
         />
 
         <div className="relative mt-16">
@@ -43,7 +42,7 @@ export default function HowItWorks() {
 
                 <Reveal delay={i * 110} className="lg:text-center">
                   <div className="lg:mt-6">
-                    <h3 className="font-display text-xl font-semibold text-ink">{s.title}</h3>
+                    <h3 className="font-sans text-xl font-semibold text-ink">{s.title}</h3>
                     <p className="mt-2 text-[0.92rem] leading-relaxed text-ink-muted lg:mx-auto lg:max-w-[15rem]">
                       {s.body}
                     </p>

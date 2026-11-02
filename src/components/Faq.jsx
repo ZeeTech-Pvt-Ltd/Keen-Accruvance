@@ -22,7 +22,7 @@ function Item({ q, a, open, onToggle, id }) {
           id={`faq-btn-${id}`}
           className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left"
         >
-          <span className="font-display text-[1.02rem] font-semibold text-ink">{q}</span>
+          <span className="font-sans text-[1.02rem] font-semibold text-ink">{q}</span>
           <span
             className={`grid size-8 shrink-0 place-items-center rounded-full transition-all duration-300 ${
               open ? 'rotate-45 bg-forest text-white' : 'bg-forest/8 text-forest'
@@ -52,7 +52,7 @@ export default function Faq() {
   const [open, setOpen] = useState(-1)
 
   return (
-    <section id="faq" className="mt-28 scroll-mt-24 lg:mt-36">
+    <section id="faq" className="mt-16 scroll-mt-24 sm:mt-20 lg:mt-36">
       <div className="wrap grid gap-12 lg:grid-cols-[1fr_1.5fr] lg:gap-20">
         {/* Left rail */}
         <div>

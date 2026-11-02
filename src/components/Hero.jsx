@@ -133,7 +133,7 @@ function PhoneMock() {
         alt=""
         width={56}
         height={56}
-        className="absolute -right-5 -top-5 size-12 animate-float rounded-full shadow-xl ring-4 ring-white/60 sm:-right-8 sm:size-14"
+        className="absolute -right-2 -top-5 size-12 animate-float rounded-full shadow-xl ring-4 ring-white/60 sm:-right-8 sm:size-14"
       />
       <img
         src={COINS.ETH.icon}
@@ -157,7 +157,7 @@ function PhoneMock() {
 
 export default function Hero() {
   return (
-    <section id="home" className="relative overflow-hidden py-28">
+    <section id="home" className="relative overflow-hidden py-16 sm:py-20 lg:py-28">
       {/* background décor */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
         <div className="absolute inset-0 bg-grid mask-fade-radial opacity-70" />

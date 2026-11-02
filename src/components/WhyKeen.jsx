@@ -25,7 +25,7 @@ const AUDIENCES = [
 
 export default function WhyKeen() {
   return (
-    <section id="why-invest" className="relative mt-28 scroll-mt-24 lg:mt-36">
+    <section id="why-invest" className="relative mt-16 scroll-mt-24 sm:mt-20 lg:mt-36">
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
         <div className="absolute left-[-10rem] top-16 h-80 w-80 rounded-full bg-[radial-gradient(closest-side,rgba(232,244,239,0.9),transparent)] blur-2xl" />
       </div>
@@ -42,7 +42,7 @@ export default function WhyKeen() {
                 >
                   <r.icon size={20} strokeWidth={1.9} aria-hidden="true" />
                 </span>
-                <h3 className="mt-5 font-display text-[1.05rem] font-semibold text-ink">{r.title}</h3>
+                <h3 className="mt-5 font-sans text-[1.05rem] font-semibold text-ink">{r.title}</h3>
                 <p className="mt-2 text-[0.92rem] leading-relaxed text-ink-muted">{r.body}</p>
               </article>
             </Reveal>

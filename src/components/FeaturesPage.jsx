@@ -147,7 +147,7 @@ export default function FeaturesPage() {
                       </span>
                     </div>
                     <h2
-                      className={`mt-6 font-display text-2xl font-semibold sm:text-3xl ${
+                      className={`mt-6 font-sans text-2xl font-semibold sm:text-3xl ${
                         f.featured ? 'text-white' : 'text-ink'
                       }`}
                     >
@@ -219,7 +219,7 @@ export default function FeaturesPage() {
                   >
                     <m.icon size={20} strokeWidth={1.9} aria-hidden="true" />
                   </span>
-                  <h3 className="mt-5 font-display text-[1.05rem] font-semibold text-ink">
+                  <h3 className="mt-5 font-sans text-[1.05rem] font-semibold text-ink">
                     {m.title}
                   </h3>
                   <p className="mt-2 text-[0.92rem] leading-relaxed text-ink-muted">{m.body}</p>

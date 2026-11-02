@@ -55,19 +55,19 @@ function Visual() {
       </div>
 
       {/* orbiting capability chips */}
-      <div className="absolute left-0 top-[18%] animate-float rounded-2xl border border-white/10 bg-white/[0.06] px-4 py-3 backdrop-blur-md">
+      <div className="absolute left-0 top-[18%] hidden animate-float rounded-2xl border border-white/10 bg-white/[0.06] px-4 py-3 backdrop-blur-md sm:block">
         <p className="tnum text-[0.72rem] font-semibold uppercase tracking-wider text-gold">AES-256</p>
         <p className="text-[0.7rem] text-mint/70">encryption at rest</p>
       </div>
       <div
-        className="absolute right-0 top-[42%] animate-float-slow rounded-2xl border border-white/10 bg-white/[0.06] px-4 py-3 text-right backdrop-blur-md"
+        className="absolute right-0 top-[42%] hidden animate-float-slow rounded-2xl border border-white/10 bg-white/[0.06] px-4 py-3 text-right backdrop-blur-md sm:block"
         style={{ animationDelay: '0.8s' }}
       >
         <p className="text-[0.72rem] font-semibold text-mint">Two-factor auth</p>
         <p className="tnum text-[0.7rem] text-gold/90">always-on protection</p>
       </div>
       <div
-        className="absolute bottom-[8%] left-[10%] animate-float-slower rounded-2xl border border-white/10 bg-white/[0.06] px-4 py-3 backdrop-blur-md"
+        className="absolute bottom-[8%] left-[10%] hidden animate-float-slower rounded-2xl border border-white/10 bg-white/[0.06] px-4 py-3 backdrop-blur-md sm:block"
         style={{ animationDelay: '1.6s' }}
       >
         <p className="flex items-center gap-2 text-[0.72rem] font-semibold text-mint">
@@ -78,7 +78,7 @@ function Visual() {
         </p>
       </div>
       <div
-        className="absolute bottom-[22%] right-[6%] animate-float rounded-full border border-white/10 bg-white/[0.06] p-3 backdrop-blur-md"
+        className="absolute bottom-[22%] right-[6%] hidden animate-float rounded-full border border-white/10 bg-white/[0.06] p-3 backdrop-blur-md sm:block"
         style={{ animationDelay: '0.4s' }}
       >
         <Radar size={18} className="text-gold" aria-hidden="true" />
@@ -89,18 +89,20 @@ function Visual() {
 
 export default function Security() {
   return (
-    <section id="security" className="mt-28 scroll-mt-24 lg:mt-36">
-      <div className="wrap">
-        <Reveal>
-          <div className="relative overflow-hidden rounded-[2.5rem] bg-gradient-to-br from-[#052b21] via-pine to-forest px-6 py-16 sm:px-10 lg:px-16 lg:py-24">
-            {/* décor */}
-            <div aria-hidden="true" className="pointer-events-none absolute inset-0">
-              <div className="absolute inset-0 bg-grid-dark opacity-50" />
-              <div className="absolute -left-32 -top-32 size-96 rounded-full bg-[radial-gradient(closest-side,rgba(14,143,108,0.4),transparent)] blur-2xl" />
-              <div className="absolute -bottom-40 -right-24 size-[28rem] rounded-full bg-[radial-gradient(closest-side,rgba(239,184,92,0.12),transparent)] blur-2xl" />
-            </div>
+    <section
+      id="security"
+      className="relative mt-16 scroll-mt-24 overflow-hidden bg-gradient-to-br from-[#052b21] via-pine to-forest py-12 sm:py-16 lg:mt-36 lg:py-24"
+    >
+      {/* décor */}
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0">
+        <div className="absolute inset-0 bg-grid-dark opacity-50" />
+        <div className="absolute -left-32 -top-32 size-96 rounded-full bg-[radial-gradient(closest-side,rgba(14,143,108,0.4),transparent)] blur-2xl" />
+        <div className="absolute -bottom-40 -right-24 size-[28rem] rounded-full bg-[radial-gradient(closest-side,rgba(239,184,92,0.12),transparent)] blur-2xl" />
+      </div>
 
-            <div className="relative grid items-center gap-14 lg:grid-cols-2 lg:gap-10">
+      <div className="wrap relative">
+        <Reveal>
+          <div className="grid items-center gap-14 lg:grid-cols-2 lg:gap-10">
               <div>
                 <p className="eyebrow text-mint">
                   <Lock size={13} strokeWidth={1.9} aria-hidden="true" />
@@ -122,7 +124,7 @@ export default function Security() {
                         <l.icon size={18} strokeWidth={1.9} aria-hidden="true" />
                       </span>
                       <div>
-                        <dt className="font-display text-[0.98rem] font-semibold text-white">{l.title}</dt>
+                        <dt className="font-sans text-[0.98rem] font-semibold text-white">{l.title}</dt>
                         <dd className="mt-1 text-[0.86rem] leading-relaxed text-mint/70">{l.body}</dd>
                       </div>
                     </Reveal>
@@ -144,7 +146,6 @@ export default function Security() {
               <Reveal delay={140}>
                 <Visual />
               </Reveal>
-            </div>
           </div>
         </Reveal>
       </div>

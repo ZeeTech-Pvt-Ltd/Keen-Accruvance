@@ -4,7 +4,7 @@ import Reveal from './Reveal.jsx'
 
 export default function About() {
   return (
-    <section id="about" className="relative mt-28 scroll-mt-24 lg:mt-36">
+    <section id="about" className="relative mt-16 scroll-mt-24 sm:mt-20 lg:mt-36">
       <div className="wrap grid gap-14 lg:grid-cols-[1fr_1.05fr] lg:gap-20">
         {/* The problem */}
         <div>
@@ -66,7 +66,7 @@ export default function About() {
               </span>
               <div>
                 <p className="eyebrow text-gold-deep">What We Do</p>
-                <h3 className="mt-3 font-display text-xl font-semibold leading-snug text-ink">
+                <h3 className="mt-3 font-sans text-xl font-semibold leading-snug text-ink">
                   Your Always-On Market Analyst
                 </h3>
               </div>

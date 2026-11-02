@@ -6,7 +6,7 @@ export default function CTA() {
   return (
     <section
       id="cta"
-      className="relative mt-28 scroll-mt-24 overflow-hidden bg-gradient-to-br from-[#064735] via-forest to-pine-deep py-20 lg:mt-36 lg:py-24"
+      className="relative mt-16 scroll-mt-24 overflow-hidden bg-gradient-to-br from-[#064735] via-forest to-pine-deep py-14 sm:py-20 lg:mt-36 lg:py-24"
     >
       {/* décor */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-0">

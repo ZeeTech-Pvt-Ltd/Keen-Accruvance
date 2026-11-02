@@ -26,7 +26,7 @@ const HIGHLIGHTS = [
 
 export default function Stats() {
   return (
-    <section aria-label="Platform highlights" className="relative mt-24 lg:mt-28">
+    <section aria-label="Platform highlights" className="relative mt-14 sm:mt-20 lg:mt-28">
       <div className="wrap">
         <Reveal>
           <dl className="grid grid-cols-2 overflow-hidden rounded-3xl border border-ink/[0.06] bg-paper shadow-card lg:grid-cols-4">
@@ -46,7 +46,7 @@ export default function Stats() {
                 <span className="grid size-11 place-items-center rounded-xl bg-forest/10 text-forest transition-transform duration-300 group-hover:scale-105">
                   <h.icon size={20} strokeWidth={1.9} aria-hidden="true" />
                 </span>
-                <dt className="mt-5 font-display text-[1.05rem] font-semibold leading-snug text-ink">
+                <dt className="mt-5 font-sans text-[1.05rem] font-semibold leading-snug text-ink">
                   {h.title}
                 </dt>
                 <dd className="mt-1.5 text-[0.86rem] leading-relaxed text-ink-muted">{h.body}</dd>

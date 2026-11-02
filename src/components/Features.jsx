@@ -5,17 +5,21 @@ import { FEATURES } from '../data/features.js'
 
 export default function Features() {
   return (
-    <section id="features" className="relative mt-28 scroll-mt-24 lg:mt-36">
+    <section id="features" className="relative mt-16 scroll-mt-24 sm:mt-20 lg:mt-36">
       <div className="wrap">
         <SectionHeading eyebrow="Features" title="Built To Support Confident Decisions" />
 
         <div className="mt-14 grid gap-6 lg:grid-cols-3">
           {FEATURES.map((f, i) => (
-            <Reveal key={f.id} delay={i * 110}>
+            <Reveal
+              key={f.id}
+              delay={i * 110}
+              className={f.featured ? 'lg:col-span-2' : ''}
+            >
               <article
-                className={`group relative flex h-full flex-col overflow-hidden rounded-[1.75rem] p-8 transition-all duration-300 hover:-translate-y-1 lg:p-9 ${
+                className={`group relative flex h-full flex-col overflow-hidden rounded-[1.75rem] p-6 transition-all duration-300 hover:-translate-y-1 sm:p-8 lg:p-9 ${
                   f.featured
-                    ? 'bg-gradient-to-br from-forest via-forest to-pine-deep text-white shadow-[0_30px_70px_-30px_rgba(5,60,47,0.75)] ring-1 ring-white/10 hover:shadow-[0_40px_80px_-30px_rgba(5,60,47,0.85)] lg:col-span-2'
+                    ? 'bg-gradient-to-br from-forest via-forest to-pine-deep text-white shadow-[0_30px_70px_-30px_rgba(5,60,47,0.75)] ring-1 ring-white/10 hover:shadow-[0_40px_80px_-30px_rgba(5,60,47,0.85)]'
                     : 'border border-ink/[0.05] bg-paper shadow-card hover:shadow-card-hover'
                 }`}
               >
@@ -50,7 +54,7 @@ export default function Features() {
                   </span>
 
                   <h3
-                    className={`mt-6 font-display text-xl font-semibold ${
+                    className={`mt-6 font-sans text-xl font-semibold ${
                       f.featured ? 'text-white' : 'text-ink'
                     }`}
                   >

@@ -273,7 +273,7 @@ function BrowserWindow() {
 
 export default function DashboardShowcase() {
   return (
-    <section id="resources" className="relative mt-28 scroll-mt-24 lg:mt-36">
+    <section id="resources" className="relative mt-16 scroll-mt-24 sm:mt-20 lg:mt-36">
       {/* décor */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
         <div className="absolute left-1/2 top-10 h-[28rem] w-[60rem] -translate-x-1/2 rounded-full bg-[radial-gradient(closest-side,rgba(232,244,239,0.85),transparent)] blur-2xl" />

@@ -39,7 +39,7 @@ export default function Footer() {
       {/* top accent hairline */}
       <div className="h-px w-full bg-gradient-to-r from-transparent via-forest/60 to-transparent" />
 
-      <div className="wrap grid gap-12 py-16 lg:grid-cols-[1.4fr_repeat(3,1fr)] lg:gap-8">
+      <div className="wrap grid gap-12 py-12 sm:py-16 lg:grid-cols-[1.4fr_repeat(3,1fr)] lg:gap-8">
         {/* Brand */}
         <div className="max-w-sm">
           <Logo tone="light" />

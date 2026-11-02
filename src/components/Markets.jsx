@@ -31,7 +31,7 @@ const MARKETS = [
 
 export default function Markets() {
   return (
-    <section id="markets" className="relative mt-28 scroll-mt-24 lg:mt-36">
+    <section id="markets" className="relative mt-16 scroll-mt-24 sm:mt-20 lg:mt-36">
       <div className="wrap">
         <SectionHeading eyebrow="Markets" title="Trade Across Four Major Markets" />
 
@@ -44,7 +44,7 @@ export default function Markets() {
                 >
                   <m.icon size={20} strokeWidth={1.9} aria-hidden="true" />
                 </span>
-                <h3 className="mt-5 font-display text-[1.05rem] font-semibold text-ink">{m.title}</h3>
+                <h3 className="mt-5 font-sans text-[1.05rem] font-semibold text-ink">{m.title}</h3>
                 <p className="mt-2 text-[0.92rem] leading-relaxed text-ink-muted">{m.body}</p>
               </article>
             </Reveal>

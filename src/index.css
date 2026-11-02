@@ -111,8 +111,8 @@
   h2,
   h3,
   h4 {
-    @apply font-display;
-    letter-spacing: -0.012em;
+    @apply font-sans;
+    letter-spacing: -0.03em;
     text-wrap: balance;
   }
 

@@ -141,7 +141,7 @@ export default function HowItWorksPage() {
                   <span className="mt-6 text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-forest">
                     {s.label}
                   </span>
-                  <h3 className="mt-2 font-display text-xl font-semibold text-ink">{s.title}</h3>
+                  <h3 className="mt-2 font-sans text-xl font-semibold text-ink">{s.title}</h3>
                   <p className="mt-3 flex-1 text-[0.93rem] leading-relaxed text-ink-muted">
                     {s.body}
                   </p>

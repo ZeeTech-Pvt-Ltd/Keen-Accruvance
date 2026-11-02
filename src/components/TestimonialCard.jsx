@@ -43,7 +43,7 @@ function Stars({ rating }) {
 export default function TestimonialCard({ t, className = '' }) {
   return (
     <figure
-      className={`group relative flex h-full flex-col rounded-3xl border border-ink/[0.05] bg-paper p-7 transition-all duration-300 hover:-translate-y-1 hover:border-forest/15 hover:shadow-card sm:p-8 ${className}`}
+      className={`group relative flex h-full flex-col rounded-3xl border border-ink/[0.05] bg-paper p-6 transition-all duration-300 hover:-translate-y-1 hover:border-forest/15 hover:shadow-card sm:p-8 ${className}`}
     >
       <Quote
         size={34}
