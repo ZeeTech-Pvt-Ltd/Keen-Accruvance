@@ -1,25 +1,31 @@
-const MARKETS = [
-  { t: 'BTC / USD', p: '67,842', c: 2.42 },
-  { t: 'ETH / USD', p: '3,412.60', c: 1.18 },
-  { t: 'SOL / USD', p: '168.24', c: -0.84 },
-  { t: 'DOT / USD', p: '7.18', c: 0.32 },
-  { t: 'BNB / USD', p: '584.20', c: 0.9 },
-  { t: 'XRP / USD', p: '0.6241', c: 1.71 },
-  { t: 'ADA / USD', p: '0.4520', c: -0.3 },
-]
+import { MARKETS } from '../data/markets.js'
+
+/* Repeat the trader-view markets so the marquee stays seamless on wide screens. */
+const ITEMS = [...MARKETS, ...MARKETS]
+
+function formatPrice(m) {
+  return m.price.toLocaleString('en-US', {
+    minimumFractionDigits: m.decimals,
+    maximumFractionDigits: m.decimals,
+  })
+}
 
 function Row({ hidden }) {
   return (
-    <div
-      className="flex w-max items-center"
-      aria-hidden={hidden || undefined}
-    >
-      {MARKETS.map((m) => {
-        const up = m.c >= 0
+    <div className="flex w-max items-center" aria-hidden={hidden || undefined}>
+      {ITEMS.map((m, i) => {
+        const up = m.change >= 0
         return (
-          <span key={m.t} className="flex items-center gap-2.5 px-7 font-mono text-[0.72rem]">
-            <span className="font-semibold uppercase tracking-wider text-white">{m.t}</span>
-            <span className="tnum text-mint/70">{m.p}</span>
+          <span key={`${m.t}-${i}`} className="flex items-center gap-2.5 px-7 font-mono text-[0.72rem]">
+            {m.icon ? (
+              <img src={m.icon} alt="" width={16} height={16} className="size-4 shrink-0" />
+            ) : (
+              <span className="grid size-4 shrink-0 place-items-center rounded-full bg-mint text-[0.5rem] font-bold text-pine">
+                {m.t.charAt(0)}
+              </span>
+            )}
+            <span className="font-semibold uppercase tracking-wider text-white">{m.t} / USD</span>
+            <span className="tnum text-mint/70">{formatPrice(m)}</span>
             <span
               className={`tnum inline-flex items-center gap-1 font-semibold ${up ? 'text-mint' : 'text-coral'}`}
             >
@@ -27,7 +33,7 @@ function Row({ hidden }) {
                 {up ? '▲' : '▼'}
               </span>
               {up ? '+' : ''}
-              {m.c.toFixed(2)}%
+              {m.change.toFixed(2)}%
             </span>
             <span className="ml-7 h-1 w-1 rotate-45 bg-gold/70" aria-hidden="true" />
           </span>
@@ -37,12 +43,11 @@ function Row({ hidden }) {
   )
 }
 
-/** Seamless marquee of sample market prices - decorative, illustrative data. */
+/** Seamless marquee of the trader-view markets. */
 export default function Ticker() {
   return (
     <div className="relative border-b border-white/10 bg-ink">
       <div className="group relative flex items-center overflow-hidden py-3">
-        {/* marquee */}
         <div className="flex w-max animate-ticker items-center group-hover:[animation-play-state:paused]">
           <Row />
           <Row hidden />

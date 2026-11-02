@@ -14,6 +14,7 @@ import SectionHeading from './SectionHeading.jsx'
 import Button from './Button.jsx'
 import Reveal from './Reveal.jsx'
 import { Spark, SparkMini, Bars, seriesTrendUp, sparkBtc, sparkEth, sparkSol, barsPnl } from './charts.jsx'
+import { MARKETS as MARKET_READOUTS } from '../data/markets.js'
 
 const MONO = {
   BTC: { letter: 'B', chip: 'bg-[#fdeecb] text-[#97680a]' },
@@ -25,12 +26,14 @@ const MONO = {
 /* Base values mirror the trader view in the hero. The tick below drifts them
    slightly so the dashboard reads as a live feed. All of it is demo data and
    labelled as such in the UI. */
-const MARKETS = [
-  { t: 'BTC', name: 'Bitcoin', price: 67842, decimals: 0, change: 2.42, spark: sparkBtc, signal: 'Buy · 92', signalTone: 'forest', phase: 0 },
-  { t: 'ETH', name: 'Ethereum', price: 3412.6, decimals: 2, change: 1.18, spark: sparkEth, signal: 'Hold · 76', signalTone: 'gold', phase: 1.4 },
-  { t: 'SOL', name: 'Solana', price: 168.24, decimals: 2, change: -0.84, spark: sparkSol, signal: 'Watch · 61', signalTone: 'coral', phase: 2.8 },
-  { t: 'DOT', name: 'Polkadot', price: 7.18, decimals: 2, change: 0.32, spark: sparkBtc, signal: 'Buy · 68', signalTone: 'forest', phase: 4.1 },
-]
+const MARKET_EXTRAS = {
+  BTC: { spark: sparkBtc, signal: 'Buy · 92', signalTone: 'forest', phase: 0 },
+  ETH: { spark: sparkEth, signal: 'Hold · 76', signalTone: 'gold', phase: 1.4 },
+  SOL: { spark: sparkSol, signal: 'Watch · 61', signalTone: 'coral', phase: 2.8 },
+  DOT: { spark: sparkBtc, signal: 'Buy · 68', signalTone: 'forest', phase: 4.1 },
+}
+
+const MARKETS = MARKET_READOUTS.map((m) => ({ ...m, ...MARKET_EXTRAS[m.t] }))
 
 const SIGNALS = [
   {
