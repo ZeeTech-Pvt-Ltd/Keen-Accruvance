@@ -34,7 +34,7 @@ export default function CTA() {
               <span aria-hidden="true" className="inline-block h-1 w-1 rotate-45 bg-gold" />
               Your next move, guided by AI
             </p>
-            <h2 className="text-balance mt-6 text-3xl font-bold leading-[1.06] text-white sm:text-5xl lg:text-[3.4rem]">
+            <h2 className="text-balance mt-6 text-3xl font-bold leading-[1.06] text-white sm:text-4xl lg:text-[2.75rem]">
               Ready To Trade Smarter?
             </h2>
             <p className="text-pretty mx-auto mt-5 max-w-2xl text-base leading-relaxed text-mint/85 sm:text-lg">
@@ -44,7 +44,7 @@ export default function CTA() {
 
             <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
               <Button href="/signup" variant="light" size="lg" arrow>
-                Get Started
+                Create My Account
               </Button>
               <Button href="/contact" variant="outline-light" size="lg">
                 Talk to us

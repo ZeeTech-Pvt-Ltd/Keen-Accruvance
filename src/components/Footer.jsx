@@ -8,7 +8,7 @@ const COLUMNS = [
     links: [
       { label: 'How It Works', href: '/how-it-works' },
       { label: 'Features', href: '/features' },
-      { label: 'Why Invest', href: '/why-invest' },
+      { label: "Who It's For", href: '/why-invest' },
       { label: 'Security', href: '/security' },
     ],
   },

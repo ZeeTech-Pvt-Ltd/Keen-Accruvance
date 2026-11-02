@@ -91,7 +91,7 @@ export default function FeaturesPage() {
               <Sparkles size={13} className="text-gold-deep" aria-hidden="true" />
               Features
             </p>
-            <h1 className="text-balance mt-6 text-4xl font-semibold leading-[1.05] text-ink sm:text-5xl">
+            <h1 className="text-balance mt-6 text-4xl font-semibold leading-[1.05] text-ink sm:text-[3.25rem]">
               The Technology Behind{' '}
               <span className="italic text-forest">Keen Accruvance</span>
             </h1>
@@ -119,7 +119,9 @@ export default function FeaturesPage() {
             return (
               <Reveal key={f.id} delay={i * 80}>
                 <article
-                  className={`grid gap-8 rounded-[2rem] border p-7 sm:p-10 lg:grid-cols-2 lg:items-center lg:gap-14 ${
+                  className={`grid gap-8 rounded-[2rem] border p-7 sm:p-10 lg:items-center lg:gap-14 ${
+                    f.bullets.length > 0 ? 'lg:grid-cols-2' : 'lg:grid-cols-1'
+                  } ${
                     f.featured
                       ? 'border-white/10 bg-gradient-to-br from-forest via-forest to-pine-deep text-white shadow-[0_30px_70px_-30px_rgba(5,60,47,0.75)]'
                       : 'border-ink/[0.05] bg-paper shadow-card'
@@ -160,32 +162,34 @@ export default function FeaturesPage() {
                     </p>
                   </div>
 
-                  <ul
-                    className={`space-y-3 rounded-2xl p-6 ${
-                      f.featured
-                        ? 'bg-white/[0.07] ring-1 ring-inset ring-white/10'
-                        : 'bg-cream'
-                    }`}
-                  >
-                    {f.bullets.map((b) => (
-                      <li key={b} className="flex items-start gap-3">
-                        <span
-                          className={`mt-0.5 grid size-5 shrink-0 place-items-center rounded-full ${
-                            f.featured ? 'bg-gold/25 text-gold' : 'bg-forest/10 text-forest'
-                          }`}
-                        >
-                          <Check size={12} strokeWidth={3} aria-hidden="true" />
-                        </span>
-                        <span
-                          className={`text-[0.93rem] leading-relaxed ${
-                            f.featured ? 'text-mint/90' : 'text-ink-muted'
-                          }`}
-                        >
-                          {b}
-                        </span>
-                      </li>
-                    ))}
-                  </ul>
+                  {f.bullets.length > 0 && (
+                    <ul
+                      className={`space-y-3 rounded-2xl p-6 ${
+                        f.featured
+                          ? 'bg-white/[0.07] ring-1 ring-inset ring-white/10'
+                          : 'bg-cream'
+                      }`}
+                    >
+                      {f.bullets.map((b) => (
+                        <li key={b} className="flex items-start gap-3">
+                          <span
+                            className={`mt-0.5 grid size-5 shrink-0 place-items-center rounded-full ${
+                              f.featured ? 'bg-gold/25 text-gold' : 'bg-forest/10 text-forest'
+                            }`}
+                          >
+                            <Check size={12} strokeWidth={3} aria-hidden="true" />
+                          </span>
+                          <span
+                            className={`text-[0.93rem] leading-relaxed ${
+                              f.featured ? 'text-mint/90' : 'text-ink-muted'
+                            }`}
+                          >
+                            {b}
+                          </span>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                 </article>
               </Reveal>
             )

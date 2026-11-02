@@ -9,6 +9,7 @@ export default function SectionHeading({
   align = 'center',
   dark = false,
   className = '',
+  titleClassName = '',
 }) {
   const center = align === 'center'
   return (
@@ -26,9 +27,9 @@ export default function SectionHeading({
         </p>
       )}
       <h2
-        className={`text-balance mt-5 text-[2.1rem] font-semibold leading-[1.06] sm:text-5xl sm:leading-[1.03] lg:text-[3.15rem] ${
+        className={`text-balance mt-5 text-[1.85rem] font-semibold leading-[1.06] sm:text-4xl sm:leading-[1.03] lg:text-[2.5rem] ${
           dark ? 'text-white' : 'text-ink'
-        }`}
+        } ${titleClassName}`}
       >
         {title}
       </h2>

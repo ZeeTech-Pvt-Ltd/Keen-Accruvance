@@ -1,58 +1,24 @@
-import { Bot, Radar, Workflow, ShieldCheck, MousePointerClick, ArrowRight } from 'lucide-react'
+import { Bot, Eye, ArrowRight } from 'lucide-react'
 import SectionHeading from './SectionHeading.jsx'
 import Reveal from './Reveal.jsx'
-
-const VALUES = [
-  {
-    icon: Bot,
-    title: 'AI-Powered Trading',
-    body: 'Models scan market data and surface patterns, so opportunities are easier to spot - and easier to understand.',
-    chip: 'bg-forest/10 text-forest',
-  },
-  {
-    icon: Radar,
-    title: 'Real-Time Market Insights',
-    body: 'Live signals and clear context across major assets help you follow what is moving, as it moves.',
-    chip: 'bg-mint text-pine',
-  },
-  {
-    icon: Workflow,
-    title: 'Automated Strategies',
-    body: 'Define your rules once and let automation execute trades on your behalf - without watching the screen all day.',
-    chip: 'bg-gold/15 text-gold-deep',
-  },
-  {
-    icon: ShieldCheck,
-    title: 'Secure By Design',
-    body: 'Encryption, layered account protection and round-the-clock monitoring guard your account at every stage.',
-    chip: 'bg-peach text-coral-hover',
-  },
-  {
-    icon: MousePointerClick,
-    title: 'Easy-To-Use Interface',
-    body: 'A calm, uncluttered dashboard that makes advanced trading tools feel approachable from day one.',
-    chip: 'bg-cream-deep text-ink',
-  },
-]
 
 export default function About() {
   return (
     <section id="about" className="relative mt-28 scroll-mt-24 lg:mt-36">
       <div className="wrap grid gap-14 lg:grid-cols-[1fr_1.05fr] lg:gap-20">
-        {/* Narrative */}
+        {/* The problem */}
         <div>
           <SectionHeading
             align="left"
-            eyebrow="About us"
-            title="Intelligent Trading Without The Complexity"
-            lead="Markets today are fast, noisy and always on. Keen Accruvance was built to cut through the noise - pairing capable AI with a clean, human-friendly platform so smarter trading decisions don't require a finance degree or a screen obsession."
+            eyebrow="The Problem"
+            title="Great Opportunities Don't Wait For Your Schedule"
+            lead="Prices shift while you sleep, work or travel. Following even one market closely takes hours, and doing it across several is nearly impossible. The result is missed moves, rushed decisions and trades driven by stress instead of strategy."
           />
           <Reveal delay={120}>
             <p className="mt-6 max-w-xl leading-relaxed text-ink-muted">
-              Our approach is simple: surface what matters, automate what is
-              repetitive, and protect every interaction. Whether you are
-              following your own ideas or letting a configured strategy run,
-              everything you need lives in one secure, connected workspace.
+              Keen Accruvance was built to fix that. Our AI trading platform handles the heavy
+              lifting of watching and analysing, so you can focus on the part that matters:
+              deciding.
             </p>
           </Reveal>
           <Reveal delay={200}>
@@ -91,24 +57,42 @@ export default function About() {
           </Reveal>
         </div>
 
-        {/* Value list */}
-        <div className="grid content-center gap-4">
-          {VALUES.map((v, i) => (
-            <Reveal key={v.title} delay={i * 80}>
-              <article className="group flex items-start gap-4 rounded-2xl border border-ink/[0.05] bg-paper p-5 shadow-[0_1px_2px_rgba(16,24,23,0.03)] transition-all duration-300 hover:-translate-y-0.5 hover:border-forest/15 hover:shadow-card sm:p-6">
-                <span
-                  className={`grid size-11 shrink-0 place-items-center rounded-xl transition-transform duration-300 group-hover:scale-105 ${v.chip}`}
-                >
-                  <v.icon size={20} strokeWidth={1.9} aria-hidden="true" />
-                </span>
-                <span>
-                  <h3 className="font-display text-[1.02rem] font-semibold text-ink">{v.title}</h3>
-                  <p className="mt-1 text-[0.92rem] leading-relaxed text-ink-muted">{v.body}</p>
-                </span>
-              </article>
-            </Reveal>
-          ))}
-        </div>
+        {/* What we do */}
+        <Reveal delay={120}>
+          <div className="relative overflow-hidden rounded-3xl border border-ink/[0.05] bg-paper p-7 shadow-card sm:p-9">
+            <div className="flex items-start gap-4">
+              <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-forest/10 text-forest">
+                <Bot size={21} strokeWidth={1.9} aria-hidden="true" />
+              </span>
+              <div>
+                <p className="eyebrow text-gold-deep">What We Do</p>
+                <h3 className="mt-3 font-display text-xl font-semibold leading-snug text-ink">
+                  Your Always-On Market Analyst
+                </h3>
+              </div>
+            </div>
+
+            <p className="mt-5 leading-relaxed text-ink-muted">
+              Think of Keen Accruvance as an analyst that never gets tired. It continuously studies
+              price movements, trends and trading volume across multiple markets. When it detects
+              a setup that matches its models, it sends you an insight explaining what it found
+              and why it matters.
+            </p>
+            <p className="mt-4 leading-relaxed text-ink-muted">
+              You review it. You accept it, adjust it or ignore it. The AI informs; you decide.
+            </p>
+
+            <div className="mt-6 rounded-2xl border border-forest/10 bg-cream px-4 py-3.5">
+              <p className="flex items-center gap-2 text-[0.82rem] font-semibold text-ink">
+                <Eye size={15} className="text-forest" aria-hidden="true" />
+                Insight detected
+              </p>
+              <p className="mt-1 text-[0.82rem] leading-relaxed text-ink-muted">
+                A setup matched the models. You get the reason, then you decide what to do next.
+              </p>
+            </div>
+          </div>
+        </Reveal>
       </div>
     </section>
   )

@@ -25,7 +25,7 @@ export default function SignupForm({ sectionId = 'signup' }) {
               <Sparkles size={13} className="text-gold-deep" aria-hidden="true" />
               Get started
             </p>
-            <h2 className="text-balance mt-5 text-[2.1rem] font-semibold leading-[1.06] text-ink sm:text-5xl sm:leading-[1.03] lg:text-[3rem]">
+            <h2 className="text-balance mt-5 text-[1.85rem] font-semibold leading-[1.06] text-ink sm:text-4xl sm:leading-[1.03] lg:text-[2.5rem]">
               Open Your Account -{' '}
               <span className="italic text-forest">In A Few Minutes.</span>
             </h2>

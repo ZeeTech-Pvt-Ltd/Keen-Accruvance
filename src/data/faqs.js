@@ -1,27 +1,35 @@
 /* Shared by the homepage FAQ section, the /faq page and its JSON-LD. */
 export const FAQS = [
   {
-    q: 'What Is Keen Accruvance?',
-    a: 'Keen Accruvance is an AI-powered trading platform that combines automated strategies, real-time market intelligence and security-focused infrastructure in one interface. It is designed to help people follow the markets with more context - not to guarantee returns.',
+    q: 'What Is An AI Trading Platform?',
+    a: 'It is a platform that uses artificial intelligence to analyse market data and surface trade ideas, helping you make decisions faster and with more information.',
   },
   {
-    q: 'Do I Need Prior Trading Experience?',
-    a: 'No. The onboarding guides you through the essentials, and the dashboard is built to stay clear whether it is your first week or your fifth year. You can explore with AI-provided signals and demo views before committing to a strategy.',
+    q: 'Does The AI Trade For Me?',
+    a: 'No. Keen Accruvance provides insights. You choose whether to act on them.',
   },
   {
-    q: 'How Do The AI Signals Work?',
-    a: 'Our models process market data such as price action, volume and momentum to produce signal ratings with readable reasoning. Signals are informational tools to support your own decisions - they are not financial advice and never a promise of profit.',
+    q: 'Do I Need Experience?',
+    a: 'No. Insights come with plain explanations, and our support team can help you get oriented.',
   },
   {
-    q: 'How Is My Account And Data Protected?',
-    a: 'We apply encryption in transit and at rest, require strong authentication with two-factor options, and continuously monitor accounts for unusual activity. Layered security controls protect access to your funds and personal data.',
+    q: 'Which Markets Can I Access?',
+    a: 'Crypto, forex, stocks and commodities, all from one account.',
   },
   {
-    q: 'Can I Pause Or Stop Automated Strategies?',
-    a: 'Yes - you are always in control. Any automated strategy can be paused, adjusted or stopped from the dashboard at any time, and your configured risk limits are respected by the execution engine throughout.',
+    q: 'Do I Need To Download Anything?',
+    a: 'No. Keen Accruvance works directly in your web browser.',
   },
   {
-    q: 'Which Markets And Assets Can I Follow?',
-    a: 'The platform currently covers major digital assets such as Bitcoin, Ethereum and Solana, with a clear market overview that tracks price, momentum and AI signal ratings for each market.',
+    q: 'How Much Do I Need To Start?',
+    a: 'Your minimum deposit depends on the account and payment method you choose. Contact our support team for the current minimum before you register.',
+  },
+  {
+    q: 'How Do Withdrawals Work?',
+    a: 'Withdrawal requests are handled from your account. Our support team can confirm the current process and timeline before you request one.',
+  },
+  {
+    q: 'Is My Money At Risk?',
+    a: 'Yes. All trading involves risk, and you could lose some or all of your capital. Please trade responsibly.',
   },
 ]

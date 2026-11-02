@@ -1,43 +1,25 @@
-import { Radar, SlidersHorizontal, Eye, MonitorSmartphone, ShieldCheck, Sprout } from 'lucide-react'
+import { Sprout, Clock3, TrendingUp } from 'lucide-react'
 import SectionHeading from './SectionHeading.jsx'
 import Reveal from './Reveal.jsx'
 
-const REASONS = [
+const AUDIENCES = [
   {
-    icon: Radar,
-    title: 'Real-Time Market Intelligence',
-    body: 'Live prices, momentum and AI readouts keep you aligned with the market as it moves.',
-    tint: 'bg-forest/10 text-forest',
-  },
-  {
-    icon: SlidersHorizontal,
-    title: 'Automated Trading Tools',
-    body: 'Define your rules and risk once - strategies then run around the clock, on your terms.',
-    tint: 'bg-gold/15 text-gold-deep',
-  },
-  {
-    icon: Eye,
-    title: 'Transparent Experience',
-    body: 'Clear fees, a full order history and readable reasoning behind every AI signal.',
+    icon: Sprout,
+    title: 'Beginners',
+    body: "Skip the confusion. Clear explanations help you understand what you're looking at.",
     tint: 'bg-mint text-pine',
   },
   {
-    icon: MonitorSmartphone,
-    title: 'Multi-Device Accessibility',
-    body: 'Start on desktop, check in from your phone - your portfolio stays in perfect sync.',
-    tint: 'bg-coral/10 text-coral-hover',
+    icon: Clock3,
+    title: 'Busy Professionals',
+    body: 'Short on time? Review insights in minutes instead of hours.',
+    tint: 'bg-gold/15 text-gold-deep',
   },
   {
-    icon: ShieldCheck,
-    title: 'Security-Focused Infrastructure',
-    body: 'Encryption, two-factor authentication and continuous monitoring on every session.',
+    icon: TrendingUp,
+    title: 'Active Traders',
+    body: 'Add an extra layer of analysis to your existing strategy and widen your market coverage.',
     tint: 'bg-forest/10 text-forest',
-  },
-  {
-    icon: Sprout,
-    title: 'Beginner-Friendly Interface',
-    body: 'Guided onboarding and clean tools make advanced trading approachable at any level.',
-    tint: 'bg-peach text-coral-hover',
   },
 ]
 
@@ -49,14 +31,10 @@ export default function WhyKeen() {
       </div>
 
       <div className="wrap">
-        <SectionHeading
-          eyebrow="Why Keen Accruvance"
-          title="Built For Smarter, More Confident Trading"
-          lead="Confidence comes from clarity - knowing what the market is doing, why your strategy is acting, and that your account is protected. That is exactly what we focus on."
-        />
+        <SectionHeading eyebrow="Who It's For" title="Whether You're Starting Out Or Scaling Up" />
 
         <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {REASONS.map((r, i) => (
+          {AUDIENCES.map((r, i) => (
             <Reveal key={r.title} delay={(i % 3) * 90}>
               <article className="group h-full rounded-2xl border border-ink/[0.05] bg-paper p-6 transition-all duration-300 hover:-translate-y-1 hover:border-forest/15 hover:shadow-card sm:p-7">
                 <span

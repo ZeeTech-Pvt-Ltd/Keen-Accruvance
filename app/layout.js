@@ -2,9 +2,9 @@ import '../src/index.css'
 
 export const metadata = {
   metadataBase: new URL('https://keen-accruvance.com'),
-  title: 'Keen Accruvance | AI Crypto Trading Platform & Signals',
+  title: 'Keen Accruvance | AI Trading Platform & Market Insights',
   description:
-    'AI-powered trading platform with real-time market intelligence, automated strategies and layered security. Explore Keen Accruvance with a free demo.',
+    'AI trading platform tracking crypto, forex, stocks and commodities around the clock. Get clear insights and stay in charge. Start your free demo.',
   applicationName: 'Keen Accruvance',
   icons: {
     icon: '/favicon.svg',
@@ -14,18 +14,18 @@ export const metadata = {
     type: 'website',
     siteName: 'Keen Accruvance',
     url: 'https://keen-accruvance.com/',
-    title: 'Keen Accruvance | AI Crypto Trading Platform & Signals',
+    title: 'Keen Accruvance | AI Trading Platform & Market Insights',
     description:
-      'AI-powered trading platform with real-time market intelligence, automated strategies and layered security. Explore Keen Accruvance with a free demo.',
+      'AI trading platform tracking crypto, forex, stocks and commodities around the clock. Get clear insights and stay in charge. Start your free demo.',
     locale: 'en_US',
     images: [{ url: '/og.png', width: 1200, height: 630, alt: 'Keen Accruvance' }],
   },
   twitter: {
     card: 'summary_large_image',
     site: '@keenaccruvance',
-    title: 'Keen Accruvance | AI Crypto Trading Platform & Signals',
+    title: 'Keen Accruvance | AI Trading Platform & Market Insights',
     description:
-      'AI-powered trading platform with real-time market intelligence, automated strategies and layered security. Explore Keen Accruvance with a free demo.',
+      'AI trading platform tracking crypto, forex, stocks and commodities around the clock. Get clear insights and stay in charge. Start your free demo.',
     images: ['/og.png'],
   },
 }

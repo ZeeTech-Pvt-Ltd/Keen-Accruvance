@@ -88,7 +88,7 @@ export default function PrivacyPage() {
     <div className="wrap py-12 sm:py-16 lg:py-20">
       <div className="mx-auto max-w-3xl">
         <p className="eyebrow text-forest">Legal</p>
-        <h1 className="mt-5 text-4xl font-semibold leading-[1.05] text-ink sm:text-5xl">Privacy Policy</h1>
+        <h1 className="mt-5 text-4xl font-semibold leading-[1.05] text-ink sm:text-[3.25rem]">Privacy Policy</h1>
         <p
           suppressHydrationWarning
           className="mt-3 font-mono text-[0.72rem] uppercase tracking-[0.16em] text-ink-muted"

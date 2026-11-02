@@ -1,69 +1,39 @@
-'use client'
-
-import { useEffect, useRef, useState } from 'react'
-import { Users, Globe2, Wallet, Clock3 } from 'lucide-react'
+import { Globe2, Activity, MonitorSmartphone, SlidersHorizontal } from 'lucide-react'
 import Reveal from './Reveal.jsx'
 
-const STATS = [
-  { icon: Users, count: 4, suffix: 'M+', decimals: 0, label: 'Registered users', note: 'across global markets' },
-  { icon: Globe2, count: 98, suffix: '+', decimals: 0, label: 'Countries reached', note: 'and growing monthly' },
-  { icon: Wallet, count: 500, prefix: '$', suffix: 'M+', decimals: 0, label: 'Customer deposits', note: 'since platform launch' },
-  { icon: Clock3, count: 24, suffix: '/7', decimals: 0, label: 'Trading access', note: 'markets move - so do we' },
+const HIGHLIGHTS = [
+  {
+    icon: Globe2,
+    title: '4 Markets, 1 Dashboard',
+    body: 'Crypto, forex, stocks and commodities.',
+  },
+  {
+    icon: Activity,
+    title: 'Insights, Not Noise',
+    body: 'Signals with a plain-language reason.',
+  },
+  {
+    icon: MonitorSmartphone,
+    title: 'Runs In Your Browser',
+    body: 'Nothing to install.',
+  },
+  {
+    icon: SlidersHorizontal,
+    title: 'Your Rules',
+    body: 'You set the limits, always.',
+  },
 ]
-
-function CountUp({ end, prefix = '', suffix = '', decimals = 0, duration = 1400 }) {
-  const ref = useRef(null)
-  const [val, setVal] = useState(0)
-  const started = useRef(false)
-
-  useEffect(() => {
-    const el = ref.current
-    if (!el) return
-    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-
-    const io = new IntersectionObserver(
-      ([entry]) => {
-        if (!entry.isIntersecting || started.current) return
-        started.current = true
-        if (reduced) {
-          setVal(end)
-          return
-        }
-        const t0 = performance.now()
-        const tick = (now) => {
-          const p = Math.min(1, (now - t0) / duration)
-          const eased = 1 - Math.pow(1 - p, 3)
-          setVal(end * eased)
-          if (p < 1) requestAnimationFrame(tick)
-        }
-        requestAnimationFrame(tick)
-        io.disconnect()
-      },
-      { threshold: 0.4 },
-    )
-    io.observe(el)
-    return () => io.disconnect()
-  }, [end, duration])
-
-  return (
-    <span ref={ref} className="tnum">
-      {prefix}
-      {val.toFixed(decimals)}
-      {suffix}
-    </span>
-  )
-}
 
 export default function Stats() {
   return (
-    <section aria-label="Platform in numbers" className="relative mt-24 lg:mt-28">
+    <section aria-label="Platform highlights" className="relative mt-24 lg:mt-28">
       <div className="wrap">
         <Reveal>
           <dl className="grid grid-cols-2 overflow-hidden rounded-3xl border border-ink/[0.06] bg-paper shadow-card lg:grid-cols-4">
-            {STATS.map((s, i) => (
+            {HIGHLIGHTS.map((h, i) => (
               <div
-                key={s.label}
-                className={`group relative flex flex-col gap-1 px-6 py-8 sm:px-8 sm:py-10 ${
+                key={h.title}
+                className={`group relative flex flex-col px-6 py-8 sm:px-8 sm:py-10 ${
                   i % 2 === 1 ? 'border-l border-ink/[0.05]' : ''
                 } ${i >= 2 ? 'border-t border-ink/[0.05] lg:border-t-0' : ''} ${
                   i === 2 ? 'lg:border-l' : ''
@@ -73,16 +43,13 @@ export default function Stats() {
                   aria-hidden="true"
                   className="pointer-events-none absolute inset-x-6 top-0 h-px bg-gradient-to-r from-transparent via-forest/25 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"
                 />
-                <dt className="order-2 mt-4 font-mono text-[0.7rem] font-medium uppercase tracking-[0.18em] text-ink-muted">
-                  {s.label}
+                <span className="grid size-11 place-items-center rounded-xl bg-forest/10 text-forest transition-transform duration-300 group-hover:scale-105">
+                  <h.icon size={20} strokeWidth={1.9} aria-hidden="true" />
+                </span>
+                <dt className="mt-5 font-display text-[1.05rem] font-semibold leading-snug text-ink">
+                  {h.title}
                 </dt>
-                <dd className="order-1 flex items-baseline gap-2.5">
-                  <span className="tnum font-display text-3xl font-semibold text-ink sm:text-[2.6rem] sm:leading-[1.05]">
-                    <CountUp end={s.count} prefix={s.prefix} suffix={s.suffix} />
-                  </span>
-                  <s.icon size={20} strokeWidth={1.8} className="shrink-0 text-forest/70" aria-hidden="true" />
-                </dd>
-                <dd className="order-3 text-[0.78rem] text-ink-muted/80">{s.note}</dd>
+                <dd className="mt-1.5 text-[0.86rem] leading-relaxed text-ink-muted">{h.body}</dd>
               </div>
             ))}
           </dl>

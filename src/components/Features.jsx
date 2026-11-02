@@ -7,11 +7,7 @@ export default function Features() {
   return (
     <section id="features" className="relative mt-28 scroll-mt-24 lg:mt-36">
       <div className="wrap">
-        <SectionHeading
-          eyebrow="Capabilities"
-          title="Technology That Works While The Markets Work"
-          lead="Three pillars come together in one platform - intelligence to see clearly, automation to act consistently, and security to keep it all safe."
-        />
+        <SectionHeading eyebrow="Features" title="Built To Support Confident Decisions" />
 
         <div className="mt-14 grid gap-6 lg:grid-cols-3">
           {FEATURES.map((f, i) => (
@@ -19,7 +15,7 @@ export default function Features() {
               <article
                 className={`group relative flex h-full flex-col overflow-hidden rounded-[1.75rem] p-8 transition-all duration-300 hover:-translate-y-1 lg:p-9 ${
                   f.featured
-                    ? 'bg-gradient-to-br from-forest via-forest to-pine-deep text-white shadow-[0_30px_70px_-30px_rgba(5,60,47,0.75)] ring-1 ring-white/10 hover:shadow-[0_40px_80px_-30px_rgba(5,60,47,0.85)]'
+                    ? 'bg-gradient-to-br from-forest via-forest to-pine-deep text-white shadow-[0_30px_70px_-30px_rgba(5,60,47,0.75)] ring-1 ring-white/10 hover:shadow-[0_40px_80px_-30px_rgba(5,60,47,0.85)] lg:col-span-2'
                     : 'border border-ink/[0.05] bg-paper shadow-card hover:shadow-card-hover'
                 }`}
               >
@@ -68,20 +64,22 @@ export default function Features() {
                     {f.body}
                   </p>
 
-                  <ul className="mt-6 space-y-2.5">
-                    {f.bullets.map((b) => (
-                      <li key={b} className="flex items-start gap-2.5 text-[0.9rem]">
-                        <span
-                          className={`mt-0.5 grid size-[18px] shrink-0 place-items-center rounded-full ${
-                            f.featured ? 'bg-gold/25 text-gold' : 'bg-forest/10 text-forest'
-                          }`}
-                        >
-                          <Check size={11} strokeWidth={3} aria-hidden="true" />
-                        </span>
-                        <span className={f.featured ? 'text-mint/90' : 'text-ink-muted'}>{b}</span>
-                      </li>
-                    ))}
-                  </ul>
+                  {f.bullets.length > 0 && (
+                    <ul className="mt-6 space-y-2.5">
+                      {f.bullets.map((b) => (
+                        <li key={b} className="flex items-start gap-2.5 text-[0.9rem]">
+                          <span
+                            className={`mt-0.5 grid size-[18px] shrink-0 place-items-center rounded-full ${
+                              f.featured ? 'bg-gold/25 text-gold' : 'bg-forest/10 text-forest'
+                            }`}
+                          >
+                            <Check size={11} strokeWidth={3} aria-hidden="true" />
+                          </span>
+                          <span className={f.featured ? 'text-mint/90' : 'text-ink-muted'}>{b}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                 </div>
               </article>
             </Reveal>

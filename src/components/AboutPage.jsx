@@ -185,7 +185,7 @@ export default function AboutPage() {
               <Sparkles size={13} className="text-gold-deep" aria-hidden="true" />
               About us
             </p>
-            <h1 className="text-balance mt-7 text-[2.6rem] font-semibold leading-[1.05] text-ink sm:text-[50px] sm:leading-[1.04]">
+            <h1 className="text-balance mt-7 text-[2.6rem] font-semibold leading-[1.05] text-ink sm:text-[3.25rem] sm:leading-[1.04]">
               A Calmer Way To Trade.
               <br />
               <span className="italic">

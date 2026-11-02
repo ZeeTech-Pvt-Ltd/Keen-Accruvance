@@ -165,7 +165,7 @@ export default function RiskDisclosurePage() {
           <Sparkles size={13} className="text-gold-deep" aria-hidden="true" />
           Legal
         </p>
-        <h1 className="mt-6 text-4xl font-semibold leading-[1.05] text-ink sm:text-5xl">
+        <h1 className="mt-6 text-4xl font-semibold leading-[1.05] text-ink sm:text-[3.25rem]">
           Risk Disclosure
         </h1>
         <p

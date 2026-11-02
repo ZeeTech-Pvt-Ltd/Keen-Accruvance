@@ -1,26 +1,27 @@
-import { Server, Lock, KeyRound, Radar, ShieldCheck, ScanFace } from 'lucide-react'
+import { Lock, KeyRound, FileText, SlidersHorizontal, Radar, ShieldCheck } from 'lucide-react'
 import Reveal from './Reveal.jsx'
+import Button from './Button.jsx'
 
 const LAYERS = [
   {
-    icon: Server,
-    title: 'Secure Infrastructure',
-    body: 'Resilient, multi-region infrastructure with least-privilege access and constant hardening.',
-  },
-  {
     icon: Lock,
-    title: 'Data Protection',
-    body: 'Industry-standard encryption keeps your data safe in transit and at rest.',
+    title: 'Protected Data',
+    body: 'Industry-standard encryption safeguards your information.',
   },
   {
     icon: KeyRound,
     title: 'Account Security',
-    body: 'Two-factor authentication and device controls guard every sign-in and withdrawal.',
+    body: 'Secure login features help keep unauthorised users out.',
   },
   {
-    icon: ScanFace,
-    title: 'Real-Time Monitoring',
-    body: 'Around-the-clock anomaly detection flags unusual activity the moment it appears.',
+    icon: FileText,
+    title: 'Open Terms',
+    body: 'Fees, policies and risk information are published clearly, not buried.',
+  },
+  {
+    icon: SlidersHorizontal,
+    title: 'No Auto-Pilot Surprises',
+    body: 'Nothing happens beyond the limits and settings you choose.',
   },
 ]
 
@@ -103,10 +104,10 @@ export default function Security() {
               <div>
                 <p className="eyebrow text-mint">
                   <Lock size={13} strokeWidth={1.9} aria-hidden="true" />
-                  Security
+                  Security &amp; Transparency
                 </p>
-                <h2 className="text-balance mt-5 text-3xl font-bold leading-[1.08] text-white sm:text-4xl lg:text-[2.8rem]">
-                  Security At Every Step
+                <h2 className="text-balance mt-5 text-3xl font-bold leading-[1.08] text-white sm:text-4xl lg:text-[2.5rem]">
+                  Your Trust Comes First
                 </h2>
                 <p className="text-pretty mt-5 max-w-xl text-base leading-relaxed text-mint/80 sm:text-lg">
                   Your account, data and funds sit behind layered, defence-in-depth
@@ -127,6 +128,17 @@ export default function Security() {
                     </Reveal>
                   ))}
                 </dl>
+
+                <p className="mt-8 max-w-md text-[0.86rem] leading-relaxed text-mint/70">
+                  Trading carries risk, and no platform can guarantee profits. We&apos;d rather
+                  tell you that upfront.
+                </p>
+
+                <div className="mt-6">
+                  <Button href="/signup" variant="light" size="md" arrow>
+                    Get Started Securely
+                  </Button>
+                </div>
               </div>
 
               <Reveal delay={140}>

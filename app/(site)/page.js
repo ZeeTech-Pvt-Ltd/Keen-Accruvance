@@ -3,6 +3,7 @@ import Ticker from '@/components/Ticker'
 import Stats from '@/components/Stats'
 import SignupForm from '@/components/SignupForm'
 import Features from '@/components/Features'
+import Markets from '@/components/Markets'
 import DashboardShowcase from '@/components/DashboardShowcase'
 import HowItWorks from '@/components/HowItWorks'
 import About from '@/components/About'
@@ -15,9 +16,9 @@ import { pageMetadata } from '@/metadata'
 import { FAQ_SCHEMA } from '@/data/faqSchema'
 
 export const metadata = pageMetadata({
-  title: 'Keen Accruvance | AI Crypto Trading Platform & Signals',
+  title: 'Keen Accruvance | AI Trading Platform & Market Insights',
   description:
-    'AI-powered trading platform with real-time market intelligence, automated strategies and layered security. Explore Keen Accruvance with a free demo.',
+    'AI trading platform tracking crypto, forex, stocks and commodities around the clock. Get clear insights and stay in charge. Start your free demo.',
   path: '/',
   canonical: 'https://keen-accruvance.com/',
 })
@@ -35,6 +36,7 @@ export default function HomePage() {
       <Stats />
       <SignupForm />
       <Features />
+      <Markets />
       <DashboardShowcase />
       <HowItWorks />
       <About />

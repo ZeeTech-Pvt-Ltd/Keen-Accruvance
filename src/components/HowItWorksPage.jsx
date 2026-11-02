@@ -92,17 +92,17 @@ export default function HowItWorksPage() {
               <Sparkles size={13} className="text-gold-deep" aria-hidden="true" />
               How It Works
             </p>
-            <h1 className="text-balance mt-6 text-4xl font-semibold leading-[1.05] text-ink sm:text-5xl">
-              From Sign Up To{' '}
-              <span className="italic text-forest">Your First Strategy</span>
+            <h1 className="text-balance mt-6 text-4xl font-semibold leading-[1.05] text-ink sm:text-[3.25rem]">
+              From Sign-Up To{' '}
+              <span className="italic text-forest">First Insight In 4 Steps</span>
             </h1>
             <p className="text-pretty mx-auto mt-5 max-w-xl text-base leading-relaxed text-ink-muted sm:text-lg">
-              Three clear steps take you from a new account to a strategy you understand and
+              Four clear steps take you from a new account to insights you understand and
               control. Here is what happens at each stage, and what you need before you start.
             </p>
             <div className="mt-9 flex flex-wrap items-center justify-center gap-3.5">
               <Button href="/signup" size="lg" arrow>
-                Create Your Free Account
+                Create My Account
               </Button>
               <Button href="/features" size="lg" variant="outline">
                 Explore The Features
@@ -116,7 +116,7 @@ export default function HowItWorksPage() {
       <section className="wrap mt-6 pb-6 sm:mt-10 lg:mt-14">
         <div className="mx-auto max-w-6xl">
           <div className="mx-auto max-w-2xl text-center">
-            <p className="eyebrow justify-center text-gold-deep">Three Steps</p>
+            <p className="eyebrow justify-center text-gold-deep">Four Steps</p>
             <h2 className="mt-5 text-3xl font-semibold leading-[1.08] text-ink sm:text-4xl">
               A Working Setup, Without The Guesswork
             </h2>
@@ -126,10 +126,10 @@ export default function HowItWorksPage() {
             </p>
           </div>
 
-          <div className="mt-12 grid gap-6 md:grid-cols-3">
+          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {STEPS.map((s, i) => (
               <Reveal key={s.n} delay={i * 110}>
-                <article className="group relative flex h-full flex-col rounded-3xl border border-ink/[0.06] bg-paper p-7 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-forest/15 sm:p-8">
+                <article className="group relative flex h-full flex-col rounded-3xl border border-ink/[0.06] bg-paper p-6 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-forest/15 sm:p-7">
                   <div className="flex items-center justify-between">
                     <span className="grid size-12 place-items-center rounded-2xl bg-gradient-to-br from-forest-soft to-pine text-white shadow-[0_10px_22px_-10px_rgba(8,122,91,0.8)]">
                       <s.icon size={21} strokeWidth={1.9} aria-hidden="true" />
@@ -145,25 +145,29 @@ export default function HowItWorksPage() {
                   <p className="mt-3 flex-1 text-[0.93rem] leading-relaxed text-ink-muted">
                     {s.body}
                   </p>
-                  <ul className="mt-5 space-y-2">
-                    {s.bullets.map((b) => (
-                      <li
-                        key={b}
-                        className="flex items-center gap-2 text-[0.84rem] font-medium text-ink"
-                      >
-                        <Check
-                          size={15}
-                          strokeWidth={3}
-                          className="shrink-0 text-forest"
-                          aria-hidden="true"
-                        />
-                        {b}
-                      </li>
-                    ))}
-                  </ul>
-                  <p className="mt-6 inline-flex self-start rounded-full bg-cream-deep px-3 py-1.5 text-[0.72rem] font-semibold text-ink-muted">
-                    {s.chip}
-                  </p>
+                  {s.bullets.length > 0 && (
+                    <ul className="mt-5 space-y-2">
+                      {s.bullets.map((b) => (
+                        <li
+                          key={b}
+                          className="flex items-center gap-2 text-[0.84rem] font-medium text-ink"
+                        >
+                          <Check
+                            size={15}
+                            strokeWidth={3}
+                            className="shrink-0 text-forest"
+                            aria-hidden="true"
+                          />
+                          {b}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                  {s.chip && (
+                    <p className="mt-6 inline-flex self-start rounded-full bg-cream-deep px-3 py-1.5 text-[0.72rem] font-semibold text-ink-muted">
+                      {s.chip}
+                    </p>
+                  )}
                 </article>
               </Reveal>
             ))}

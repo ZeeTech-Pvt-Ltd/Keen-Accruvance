@@ -26,7 +26,7 @@ export default function NotFoundPage() {
             404
           </p>
 
-          <h1 className="text-balance mt-2 text-3xl font-semibold leading-[1.08] text-ink sm:text-4xl">
+          <h1 className="text-balance mt-2 text-3xl font-semibold leading-[1.08] text-ink sm:text-[3.25rem]">
             This Page Has Gone Off The Charts
           </h1>
           <p className="text-pretty mx-auto mt-4 max-w-md text-base leading-relaxed text-ink-muted sm:text-lg">

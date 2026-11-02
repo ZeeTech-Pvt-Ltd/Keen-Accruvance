@@ -1,4 +1,4 @@
-import { Sparkles, Bot, ArrowUpRight, Activity, Lock, Globe2, Clock3 } from 'lucide-react'
+import { Sparkles, Bot, ArrowUpRight, Activity } from 'lucide-react'
 import Button from './Button.jsx'
 import Reveal from './Reveal.jsx'
 import { Spark, SparkMini, seriesTrendMild, sparkBtc, sparkEth, sparkSol } from './charts.jsx'
@@ -172,52 +172,44 @@ export default function Hero() {
           <Reveal>
             <p className="eyebrow text-forest">
               <Sparkles size={13} className="text-gold-deep" aria-hidden="true" />
-              AI-Powered Trading
+              AI Trading Platform
             </p>
           </Reveal>
 
           <Reveal delay={90}>
-            <h1 className="text-balance mt-7 text-[2.7rem] font-semibold leading-[1.03] text-ink sm:text-6xl lg:text-[4.15rem]">
-              Smarter Trading.
+            <h1 className="text-balance mt-7 text-[2.6rem] font-semibold leading-[1.03] text-ink sm:text-[3.25rem]">
+              Markets Move All Day.
               <br />
               <span className="italic">
-                Powered By{' '}
+                Let{' '}
                 <span className="bg-gradient-to-r from-forest-soft via-forest to-pine bg-clip-text text-transparent">
-                  AI.
-                </span>
+                  AI
+                </span>{' '}
+                Keep Watch.
               </span>
             </h1>
           </Reveal>
 
           <Reveal delay={170}>
             <p className="text-pretty mt-7 max-w-xl text-base leading-relaxed text-ink-muted sm:text-lg">
-              Keen Accruvance brings AI-driven automation, real-time market
-              intelligence and security-first infrastructure together in one
-              clear, easy-to-use trading platform - so you can trade with more
-              context and less guesswork.
+              Keen Accruvance is an AI trading platform that tracks the markets around the
+              clock, spots patterns worth your attention, and delivers them as clear,
+              actionable insights. You stay in charge of every trade.
             </p>
           </Reveal>
 
           <Reveal delay={250}>
             <div className="mt-9 flex flex-wrap items-center gap-3.5">
               <Button href="/signup" size="lg" arrow>
-                Get Started
+                Start Trading Smarter
               </Button>
             </div>
           </Reveal>
 
           <Reveal delay={330}>
-            <ul className="mt-12 flex flex-wrap items-center gap-x-6 gap-y-3 font-mono text-[0.68rem] uppercase tracking-[0.12em] text-ink-muted">
-              <li className="flex items-center gap-2">
-                <Lock size={14} className="text-forest" aria-hidden="true" /> Encrypted
-              </li>
-              <li className="flex items-center gap-2">
-                <Globe2 size={14} className="text-forest" aria-hidden="true" /> 98+ countries
-              </li>
-              <li className="flex items-center gap-2">
-                <Clock3 size={14} className="text-forest" aria-hidden="true" /> 24/7 markets
-              </li>
-            </ul>
+            <p className="mt-8 text-[0.8rem] leading-relaxed text-ink-muted">
+              No credit card to register · Quick setup · Your data stays private
+            </p>
           </Reveal>
         </div>
 

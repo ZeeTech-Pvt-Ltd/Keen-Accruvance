@@ -64,7 +64,7 @@ export default function ReviewsPage() {
               <Sparkles size={13} className="text-gold-deep" aria-hidden="true" />
               Reviews
             </p>
-            <h1 className="text-balance mt-6 text-4xl font-semibold leading-[1.05] text-ink sm:text-5xl">
+            <h1 className="text-balance mt-6 text-4xl font-semibold leading-[1.05] text-ink sm:text-[3.25rem]">
               What Traders Say About{' '}
               <span className="italic text-forest">Keen Accruvance</span>
             </h1>
