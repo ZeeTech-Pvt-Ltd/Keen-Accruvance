@@ -29,15 +29,11 @@ export default function Stats() {
     <section aria-label="Platform highlights" className="relative mt-14 sm:mt-20 lg:mt-28">
       <div className="wrap">
         <Reveal>
-          <dl className="grid grid-cols-2 overflow-hidden rounded-3xl border border-ink/[0.06] bg-paper shadow-card lg:grid-cols-4">
-            {HIGHLIGHTS.map((h, i) => (
+          <dl className="grid grid-cols-1 gap-px overflow-hidden rounded-3xl border border-ink/[0.06] bg-ink/[0.06] shadow-card sm:grid-cols-2 lg:grid-cols-4">
+            {HIGHLIGHTS.map((h) => (
               <div
                 key={h.title}
-                className={`group relative flex flex-col px-6 py-8 sm:px-8 sm:py-10 ${
-                  i % 2 === 1 ? 'border-l border-ink/[0.05]' : ''
-                } ${i >= 2 ? 'border-t border-ink/[0.05] lg:border-t-0' : ''} ${
-                  i === 2 ? 'lg:border-l' : ''
-                }`}
+                className="group relative flex flex-col bg-paper px-6 py-8 sm:px-8 sm:py-10"
               >
                 <span
                   aria-hidden="true"
