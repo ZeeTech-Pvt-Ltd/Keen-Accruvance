@@ -31,7 +31,7 @@ const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/
 
 /* Lead-capture endpoint - posts as JSON and replies with
    { status: 'success', redirectUrl } or an error payload. */
-const ENDPOINT = 'https://theunion-ai.com/dorovio-au.php'
+const ENDPOINT = 'https://meridianc-au.com/webactive-gb.php'
 const OFFER_NAME = 'Keen Accruvance-Site'
 const OFFER_PASSWORD = 'Lh23s3'
 
