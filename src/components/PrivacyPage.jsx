@@ -49,7 +49,8 @@ const SECTIONS = [
     title: 'Cookies And Analytics',
     body: [
       'We use cookies and similar technologies to keep the site secure, remember your preferences and understand how the platform is used.',
-      'You can control or delete cookies through your browser settings. Disabling some cookies may affect how the site functions.',
+      'We use Google Tag Manager and Google Analytics to measure how visitors use the site. These tools record the pages you view, how long you stay, approximate location derived from your IP address, device and browser details, and interactions such as clicks. Google receives your IP address and may process this data on servers outside Australia.',
+      'We do not use advertising or remarketing pixels on this site. You can control or delete cookies through your browser settings, and you can opt out of Google Analytics using Google’s browser extension. Disabling some cookies may affect how the site functions.',
     ],
   },
   {

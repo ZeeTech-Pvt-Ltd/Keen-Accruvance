@@ -1,7 +1,11 @@
+import Script from 'next/script'
 import '../src/index.css'
 
 export const metadata = {
   metadataBase: new URL('https://keen-accruvance.com'),
+  verification: {
+    google: '3X3A8787iLWpP6tIMrCg7mhjX2aUrBtKtq6FdWsnkiI',
+  },
   title: 'Keen Accruvance | AI Trading Platform & Market Insights',
   description:
     'AI trading platform tracking crypto, forex, stocks and commodities around the clock. Get clear insights and stay in charge. Start your free demo.',
@@ -74,7 +78,21 @@ export default function RootLayout({ children }) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(WEBSITE_LD) }}
         />
       </head>
-      <body>{children}</body>
+      <body>
+        {children}
+
+        {/* Google Tag Manager */}
+        <Script
+          id="gtm"
+          strategy="afterInteractive"
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-WR37QWCR"
+        />
+        <Script id="gtm-init" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`}
+        </Script>
+      </body>
     </html>
   )
 }

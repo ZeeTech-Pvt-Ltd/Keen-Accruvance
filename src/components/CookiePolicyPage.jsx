@@ -13,7 +13,7 @@ const SECTIONS = [
     body: [
       'Essential cookies - required for the site to function, such as keeping your session secure and remembering basic preferences. These cannot be switched off.',
       'Preference cookies - remember choices you make, such as language, region and display settings, so you don’t have to set them again on every visit.',
-      'Analytics cookies - help us understand which pages are visited, how long people stay and where they drop off, so we can improve the experience. They are aggregated and do not identify you personally.',
+      'Analytics cookies - help us understand which pages are visited, how long people stay and where they drop off, so we can improve the experience. On this site they are set by Google Analytics, loaded through Google Tag Manager. They are aggregated and do not identify you personally.',
     ],
   },
   {
