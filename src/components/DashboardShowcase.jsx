@@ -111,14 +111,14 @@ function MarketRow({ row, tick }) {
       </span>
 
       <div className="flex items-center gap-1.5">
-        <span className={`tnum text-[0.82rem] font-semibold ${up ? 'text-forest' : 'text-coral'}`}>
+        <span className={`tnum text-[0.82rem] font-semibold ${up ? 'text-forest' : 'text-coral-text'}`}>
           {up ? '+' : ''}
           {change.toFixed(2)}%
         </span>
         {up ? (
           <ArrowUpRight size={14} className="text-forest" aria-hidden="true" />
         ) : (
-          <ArrowDownRight size={14} className="text-coral" aria-hidden="true" />
+          <ArrowDownRight size={14} className="text-coral-text" aria-hidden="true" />
         )}
       </div>
 
@@ -128,7 +128,7 @@ function MarketRow({ row, tick }) {
             ? 'bg-forest/10 text-forest'
             : row.signalTone === 'gold'
               ? 'bg-gold/15 text-gold-deep'
-              : 'bg-coral/10 text-coral-hover'
+              : 'bg-coral/10 text-coral-text'
         }`}
       >
         {row.signal}
@@ -186,7 +186,7 @@ function BrowserWindow() {
             </div>
 
             <div className="relative mt-4 min-h-[140px] flex-1">
-              <Spark data={seriesTrendUp} w={760} h={220} stroke="#0e8f6c" dot grid fit />
+              <Spark data={seriesTrendUp} w={760} h={220} stroke="#0e8f6c" dot grid fit ariaLabel="Illustrative portfolio performance chart showing an upward trend" />
               <span className="absolute left-4 top-3 inline-flex items-center gap-1.5 rounded-full border border-forest/15 bg-paper/90 px-2.5 py-1 text-[0.7rem] font-semibold text-forest shadow-sm backdrop-blur">
                 <Bot size={12} aria-hidden="true" /> AI trend · upward bias
               </span>
@@ -264,7 +264,7 @@ function BrowserWindow() {
             <div className="tnum mt-3 flex items-baseline gap-2">
               <span className="font-sans text-2xl font-bold text-forest">+14.6%</span>
             </div>
-            <div className="mt-4 text-ink/40">
+            <div className="mt-4 text-ink/60">
               <Bars data={barsPnl} w={420} h={150} />
             </div>
           </div>

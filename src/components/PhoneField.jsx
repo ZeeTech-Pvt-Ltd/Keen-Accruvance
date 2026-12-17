@@ -204,7 +204,7 @@ export default function PhoneField({
       </div>
 
       {error && (
-        <p id={errorId} role="alert" className="mt-1.5 text-[0.78rem] text-coral-hover">
+        <p id={errorId} role="alert" className="mt-1.5 text-[0.78rem] text-coral-text">
           {error}
         </p>
       )}

@@ -35,15 +35,17 @@ export default function Stats() {
                 key={h.title}
                 className="group relative flex flex-col bg-paper px-6 py-8 sm:px-8 sm:py-10"
               >
-                <span
-                  aria-hidden="true"
-                  className="pointer-events-none absolute inset-x-6 top-0 h-px bg-gradient-to-r from-transparent via-forest/25 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"
-                />
-                <span className="grid size-11 place-items-center rounded-xl bg-forest/10 text-forest transition-transform duration-300 group-hover:scale-105">
-                  <h.icon size={20} strokeWidth={1.9} aria-hidden="true" />
-                </span>
-                <dt className="mt-5 font-sans text-[1.05rem] font-semibold leading-snug text-ink">
-                  {h.title}
+                <dt className="flex flex-col">
+                  <span
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-x-6 top-0 h-px bg-gradient-to-r from-transparent via-forest/25 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                  />
+                  <span className="grid size-11 place-items-center rounded-xl bg-forest/10 text-forest transition-transform duration-300 group-hover:scale-105">
+                    <h.icon size={20} strokeWidth={1.9} aria-hidden="true" />
+                  </span>
+                  <span className="mt-5 block font-sans text-[1.05rem] font-semibold leading-snug text-ink">
+                    {h.title}
+                  </span>
                 </dt>
                 <dd className="mt-1.5 text-[0.86rem] leading-relaxed text-ink-muted">{h.body}</dd>
               </div>

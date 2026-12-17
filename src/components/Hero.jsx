@@ -22,7 +22,7 @@ function CoinRow({ ticker, name, data, change }) {
       </span>
       <SparkMini data={data} w={70} h={20} stroke={up ? '#0e8f6c' : '#e56b52'} className="w-16" />
       <span
-        className={`tnum ml-auto text-right text-[0.68rem] font-semibold ${up ? 'text-forest' : 'text-coral'}`}
+        className={`tnum ml-auto text-right text-[0.68rem] font-semibold ${up ? 'text-forest' : 'text-coral-text'}`}
       >
         {up ? '+' : ''}
         {change}%
@@ -50,7 +50,7 @@ function PhoneMock() {
         <div className="overflow-hidden rounded-[2.35rem] bg-[#fdfcf8]">
           {/* status bar */}
           <div className="relative flex items-center justify-between px-6 pt-4">
-            <span className="text-[0.6rem] font-semibold text-ink/50">9:41</span>
+            <span className="text-[0.6rem] font-semibold text-ink-muted">9:41</span>
             <span aria-hidden="true" className="absolute left-1/2 top-2.5 h-[18px] w-[72px] -translate-x-1/2 rounded-full bg-ink" />
             <span aria-hidden="true" className="flex items-end gap-[2.5px]">
               <span className="h-1 w-[3px] rounded-sm bg-ink/50" />
@@ -64,7 +64,7 @@ function PhoneMock() {
             {/* header */}
             <div className="flex items-center justify-between">
               <div>
-                <p className="text-[0.62rem] font-semibold uppercase tracking-[0.16em] text-ink/40">Portfolio</p>
+                <p className="text-[0.62rem] font-semibold uppercase tracking-[0.16em] text-ink-muted">Portfolio</p>
                 <p className="tnum font-sans text-[1.55rem] font-bold leading-none text-ink">$24,380</p>
               </div>
               <span className="inline-flex items-center gap-1 rounded-full border border-forest/20 bg-forest/5 px-2 py-1 text-[0.55rem] font-semibold uppercase tracking-wide text-forest">
@@ -80,14 +80,14 @@ function PhoneMock() {
 
             {/* AI trend chart */}
             <div className="relative mt-3 overflow-hidden rounded-2xl border border-ink/[0.04] bg-gradient-to-b from-mint/60 to-transparent p-2">
-              <Spark data={seriesTrendMild} w={560} h={150} stroke="#0e8f6c" dot grid />
+              <Spark data={seriesTrendMild} w={560} h={150} stroke="#0e8f6c" dot grid ariaLabel="Illustrative portfolio chart showing an upward trend" />
               <span className="absolute right-2 top-2 inline-flex items-center gap-1 rounded-full bg-paper/90 px-2 py-1 text-[0.55rem] font-semibold text-forest shadow-sm ring-1 ring-ink/5 backdrop-blur">
                 <Bot size={10} /> AI uptrend
               </span>
             </div>
 
             {/* markets */}
-            <p className="mb-1 mt-3.5 flex items-center justify-between px-1.5 text-[0.62rem] font-semibold uppercase tracking-[0.14em] text-ink/40">
+            <p className="mb-1 mt-3.5 flex items-center justify-between px-1.5 text-[0.62rem] font-semibold uppercase tracking-[0.14em] text-ink-muted">
               Markets
               <span className="inline-flex items-center gap-1 normal-case tracking-normal text-forest">
                 <Activity size={10} /> Live

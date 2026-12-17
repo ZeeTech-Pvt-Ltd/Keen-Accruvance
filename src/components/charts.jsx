@@ -95,6 +95,7 @@ export function Spark({
   className = '',
   role = 'img',
   fit = false,
+  ariaLabel = 'Illustrative chart',
 }) {
   const uid = useId()
   const gid = id || `g-${uid.replace(/[:]/g, '')}`
@@ -110,6 +111,7 @@ export function Spark({
       className={`${fit ? 'h-full' : 'h-auto'} w-full ${className}`}
       role={role}
       aria-hidden={role !== 'img'}
+      aria-label={role === 'img' ? ariaLabel : undefined}
     >
       {grid &&
         [0.25, 0.5, 0.75].map((t) => (

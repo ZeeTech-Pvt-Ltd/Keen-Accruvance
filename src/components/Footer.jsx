@@ -91,7 +91,7 @@ export default function Footer() {
       {/* Risk disclosure */}
       <div className="border-t border-white/[0.07]">
         <div className="wrap py-8">
-          <p className="text-[0.72rem] leading-relaxed text-mint/45">
+          <p className="text-[0.72rem] leading-relaxed text-mint/60">
             <strong className="font-semibold text-mint/65">Risk disclosure:</strong>{' '}
             Trading digital assets and related products carries a high level of risk and may not
             be suitable for all investors. Market prices are volatile and you may lose some or all
@@ -105,7 +105,7 @@ export default function Footer() {
             </a>{' '}
             and consider seeking independent financial advice before trading.
           </p>
-          <div className="mt-6 flex flex-col items-start justify-between gap-3 text-[0.78rem] text-mint/40 sm:flex-row sm:items-center">
+          <div className="mt-6 flex flex-col items-start justify-between gap-3 text-[0.78rem] text-mint/60 sm:flex-row sm:items-center">
             <p>© {new Date().getFullYear()} Keen Accruvance. All rights reserved.</p>
           </div>
         </div>

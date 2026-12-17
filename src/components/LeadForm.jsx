@@ -249,7 +249,7 @@ export default function LeadForm({
                   />
                 </div>
                 {errors[f.key] && (
-                  <p id={`${f.id}-error`} role="alert" className="mt-1.5 text-[0.78rem] text-coral-hover">
+                  <p id={`${f.id}-error`} role="alert" className="mt-1.5 text-[0.78rem] text-coral-text">
                     {errors[f.key]}
                   </p>
                 )}
@@ -283,7 +283,7 @@ export default function LeadForm({
               />
             </div>
             {errors.email && (
-              <p id="sf-email-error" role="alert" className="mt-1.5 text-[0.78rem] text-coral-hover">
+              <p id="sf-email-error" role="alert" className="mt-1.5 text-[0.78rem] text-coral-text">
                 {errors.email}
               </p>
             )}
@@ -310,7 +310,7 @@ export default function LeadForm({
           {serverMsg && (
             <p
               role="alert"
-              className="mt-6 rounded-xl border border-coral/25 bg-peach/50 px-4 py-3 text-[0.85rem] font-medium leading-relaxed text-coral-hover"
+              className="mt-6 rounded-xl border border-coral/25 bg-peach/50 px-4 py-3 text-[0.85rem] font-medium leading-relaxed text-coral-text"
             >
               {serverMsg}
             </p>

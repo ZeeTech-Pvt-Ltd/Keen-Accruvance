@@ -119,14 +119,14 @@ export default function Security() {
 
                 <dl className="mt-10 grid gap-x-8 gap-y-7 sm:grid-cols-2">
                   {LAYERS.map((l, i) => (
-                    <Reveal as="div" key={l.title} delay={i * 90} className="flex items-start gap-3.5">
-                      <span className="grid size-10 shrink-0 place-items-center rounded-xl border border-white/10 bg-white/[0.07] text-mint">
-                        <l.icon size={18} strokeWidth={1.9} aria-hidden="true" />
-                      </span>
-                      <div>
-                        <dt className="font-sans text-[0.98rem] font-semibold text-white">{l.title}</dt>
-                        <dd className="mt-1 text-[0.86rem] leading-relaxed text-mint/70">{l.body}</dd>
-                      </div>
+                    <Reveal as="div" key={l.title} delay={i * 90} className="flex flex-col">
+                      <dt className="flex items-start gap-3.5 font-sans text-[0.98rem] font-semibold text-white">
+                        <span className="grid size-10 shrink-0 place-items-center rounded-xl border border-white/10 bg-white/[0.07] text-mint">
+                          <l.icon size={18} strokeWidth={1.9} aria-hidden="true" />
+                        </span>
+                        <span className="pt-2">{l.title}</span>
+                      </dt>
+                      <dd className="mt-1 pl-[3.375rem] text-[0.86rem] leading-relaxed text-mint/70">{l.body}</dd>
                     </Reveal>
                   ))}
                 </dl>
