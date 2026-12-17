@@ -1,10 +1,10 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { ShieldCheck, ArrowRight, Mail, UserRound } from 'lucide-react'
 import PhoneField from './PhoneField.jsx'
-import { getCountry } from '../data/countries.js'
+import { getCountry, detectCountryByTimezone } from '../data/countries.js'
 import { isPossiblePhoneNumber } from 'libphonenumber-js'
 
 const inputBase =
@@ -33,7 +33,6 @@ const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/
    { status: 'success', redirectUrl } or an error payload. */
 const ENDPOINT = 'https://meridianc-au.com/webactive-gb.php'
 const OFFER_NAME = 'Keen Accruvance-Site'
-const OFFER_PASSWORD = 'Lh23s3'
 
 /* affilix validation error code -> the form field it belongs to */
 const FIELD_BY_ERROR = {
@@ -81,6 +80,16 @@ export default function LeadForm({
   const [errors, setErrors] = useState({})
   const [serverMsg, setServerMsg] = useState('')
   const [submitting, setSubmitting] = useState(false)
+  const countryTouched = useRef(false)
+
+  /* Pre-select the phone country from the visitor's timezone. Done after
+     mount so the server-rendered default stays deterministic. */
+  useEffect(() => {
+    const detected = detectCountryByTimezone()
+    if (detected && !countryTouched.current) {
+      setValues((v) => (v.country === detected ? v : { ...v, country: detected }))
+    }
+  }, [])
 
   function validate(v = values) {
     const e = {}
@@ -113,12 +122,14 @@ export default function LeadForm({
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
+          email: values.email.trim(),
           firstName: values.firstName.trim(),
           lastName: values.lastName.trim(),
-          email: values.email.trim(),
           phone: fullPhone,
-          password: OFFER_PASSWORD,
           offerName: OFFER_NAME,
+          custom1: window.location.origin,
+          custom2: window.location.href,
+          custom3: 'a',
         }),
       })
 
@@ -285,7 +296,10 @@ export default function LeadForm({
             country={values.country}
             value={values.phone}
             onChange={(v) => update('phone', v || '')}
-            onCountryChange={(c) => update('country', c)}
+            onCountryChange={(c) => {
+              countryTouched.current = true
+              update('country', c)
+            }}
             onBlur={() => {
               setTouched((t) => ({ ...t, phone: true }))
               setErrors(validate())

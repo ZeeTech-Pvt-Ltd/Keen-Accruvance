@@ -30,6 +30,8 @@ export default function Button({
   className = '',
   children,
   ariaLabel,
+  target,
+  rel,
 }) {
   const cls = `group/btn inline-flex select-none items-center justify-center rounded-full font-semibold tracking-[-0.01em] transition-all duration-200 active:scale-[0.98] ${sizes[size]} ${variants[variant]} ${className}`
 
@@ -58,7 +60,7 @@ export default function Button({
       )
     }
     return (
-      <a href={href} className={cls} aria-label={ariaLabel}>
+      <a href={href} target={target} rel={rel} className={cls} aria-label={ariaLabel}>
         {inner}
       </a>
     )

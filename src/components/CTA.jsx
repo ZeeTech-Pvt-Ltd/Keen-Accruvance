@@ -41,11 +41,15 @@ export default function CTA() {
               </p>
 
               <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
-                <Button href="/signup" variant="light" size="lg" arrow>
+                <Button
+                  href="https://vectorai360.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  variant="light"
+                  size="lg"
+                  arrow
+                >
                   Create My Account
-                </Button>
-                <Button href="/contact" variant="outline-light" size="lg">
-                  Talk to us
                 </Button>
               </div>
             </div>
