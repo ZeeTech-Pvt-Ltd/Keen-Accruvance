@@ -177,7 +177,7 @@ export default function Hero() {
           </Reveal>
 
           <Reveal delay={90}>
-            <h1 className="text-balance mt-7 text-[2.6rem] font-semibold leading-[1.03] text-ink sm:text-[3.25rem]">
+            <h1 className="text-balance mt-7 text-[2rem] font-semibold leading-[1.03] text-ink sm:text-[3.25rem]">
               Markets Move All Day.
               <br />
               <span className="italic">
@@ -191,7 +191,7 @@ export default function Hero() {
           </Reveal>
 
           <Reveal delay={170}>
-            <p className="text-pretty mt-7 max-w-xl text-base leading-relaxed text-ink-muted sm:text-lg">
+            <p className="text-pretty mt-7 max-w-xl text-sm leading-relaxed text-ink-muted sm:text-lg">
               Keen Accruvance is an AI trading platform that tracks the markets around the
               clock, spots patterns worth your attention, and delivers them as clear,
               actionable insights. You stay in charge of every trade.

@@ -64,20 +64,17 @@ export default function ReviewsPage() {
               <Sparkles size={13} className="text-gold-deep" aria-hidden="true" />
               Reviews
             </p>
-            <h1 className="text-balance mt-6 text-4xl font-semibold leading-[1.05] text-ink sm:text-[3.25rem]">
+            <h1 className="text-balance mt-6 text-3xl font-semibold leading-[1.05] text-ink sm:text-[3.25rem]">
               What Traders Say About{' '}
               <span className="italic text-forest">Keen Accruvance</span>
             </h1>
-            <p className="text-pretty mx-auto mt-5 max-w-xl text-base leading-relaxed text-ink-muted sm:text-lg">
+            <p className="text-pretty mx-auto mt-5 max-w-xl text-sm leading-relaxed text-ink-muted sm:text-lg">
               Honest notes from people who use the platform in their own way. See what stood out
               to them, then decide whether Keen Accruvance fits how you like to trade.
             </p>
             <div className="mt-9 flex flex-wrap items-center justify-center gap-3.5">
               <Button href="/signup" size="lg" arrow>
                 Get Started
-              </Button>
-              <Button href="/contact" size="lg" variant="outline">
-                Talk To Support
               </Button>
             </div>
           </div>
@@ -89,7 +86,7 @@ export default function ReviewsPage() {
         <div className="mx-auto max-w-5xl">
           <div className="mx-auto max-w-2xl text-center">
             <p className="eyebrow justify-center text-gold-deep">In Their Own Words</p>
-            <h2 className="mt-5 text-3xl font-semibold leading-[1.08] text-ink sm:text-4xl">
+            <h2 className="mt-5 text-2xl font-semibold leading-[1.08] text-ink sm:text-4xl">
               Traders On The Platform
             </h2>
             <p className="text-pretty mx-auto mt-4 max-w-xl leading-relaxed text-ink-muted">
@@ -109,7 +106,7 @@ export default function ReviewsPage() {
         <div className="mx-auto max-w-6xl">
           <div className="mx-auto max-w-2xl text-center">
             <p className="eyebrow justify-center text-forest">What Comes Up</p>
-            <h2 className="mt-5 text-3xl font-semibold leading-[1.08] text-ink sm:text-4xl">
+            <h2 className="mt-5 text-2xl font-semibold leading-[1.08] text-ink sm:text-4xl">
               What The Feedback Covers
             </h2>
             <p className="text-pretty mx-auto mt-4 max-w-xl leading-relaxed text-ink-muted">
@@ -140,7 +137,7 @@ export default function ReviewsPage() {
         <div className="mx-auto grid max-w-5xl gap-10 rounded-[2rem] border border-ink/[0.05] bg-cream-deep/60 p-7 sm:p-10 lg:grid-cols-[1fr_1fr] lg:gap-16 lg:p-12">
           <div>
             <p className="eyebrow text-gold-deep">A Note On Reviews</p>
-            <h2 className="mt-5 text-3xl font-semibold leading-[1.08] text-ink sm:text-4xl">
+            <h2 className="mt-5 text-2xl font-semibold leading-[1.08] text-ink sm:text-4xl">
               How To Read These Reviews
             </h2>
             <p className="mt-5 leading-relaxed text-ink-muted">
@@ -157,7 +154,7 @@ export default function ReviewsPage() {
                   className="mt-2 size-1.5 shrink-0 rounded-full bg-forest"
                   aria-hidden="true"
                 />
-                <span className="text-[0.95rem] leading-relaxed text-ink-muted">{note}</span>
+                <span className="text-sm leading-relaxed sm:text-[0.95rem] text-ink-muted">{note}</span>
               </li>
             ))}
           </ul>
@@ -173,7 +170,7 @@ export default function ReviewsPage() {
           />
           <div className="relative mx-auto max-w-2xl">
             <p className="eyebrow justify-center text-gold">Your Turn</p>
-            <h2 className="mt-5 text-3xl font-semibold leading-[1.08] text-white sm:text-4xl">
+            <h2 className="mt-5 text-2xl font-semibold leading-[1.08] text-white sm:text-4xl">
               Used Keen Accruvance? Tell Us How It Went
             </h2>
             <p className="text-pretty mx-auto mt-4 max-w-xl text-[0.98rem] leading-relaxed text-mint/80">
@@ -183,14 +180,14 @@ export default function ReviewsPage() {
             <div className="mt-9 flex flex-wrap items-center justify-center gap-3.5">
               <a
                 href="mailto:support@keen-accruvance.com"
-                className="group inline-flex items-center gap-2 rounded-full bg-paper px-7 py-3.5 text-[0.98rem] font-semibold text-pine shadow-[0_18px_35px_-14px_rgba(4,30,23,0.7)] transition-all hover:-translate-y-0.5 hover:bg-mint"
+                className="group inline-flex items-center gap-2 rounded-full bg-paper px-7 py-3.5 text-[0.8125rem] font-semibold sm:text-[0.98rem] text-pine shadow-[0_18px_35px_-14px_rgba(4,30,23,0.7)] transition-all hover:-translate-y-0.5 hover:bg-mint"
               >
                 <Mail size={17} aria-hidden="true" />
                 Send Your Feedback
               </a>
               <a
                 href="/signup"
-                className="group inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-[0.98rem] font-semibold text-white ring-1 ring-inset ring-white/25 transition-all hover:bg-white/10 hover:ring-white/40"
+                className="group inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-[0.8125rem] font-semibold sm:text-[0.98rem] text-white ring-1 ring-inset ring-white/25 transition-all hover:bg-white/10 hover:ring-white/40"
               >
                 Create Your Demo
                 <ArrowRight

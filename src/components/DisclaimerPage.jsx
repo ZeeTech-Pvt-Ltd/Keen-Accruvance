@@ -62,14 +62,14 @@ export default function DisclaimerPage() {
     <div className="wrap py-12 sm:py-16 lg:py-20">
       <div className="mx-auto max-w-3xl">
         <p className="eyebrow text-forest">Legal</p>
-        <h1 className="mt-5 text-4xl font-semibold leading-[1.05] text-ink sm:text-[3.25rem]">Disclaimer</h1>
+        <h1 className="mt-5 text-3xl font-semibold leading-[1.05] text-ink sm:text-[3.25rem]">Disclaimer</h1>
         <p
           suppressHydrationWarning
           className="mt-3 font-mono text-[0.72rem] uppercase tracking-[0.16em] text-ink-muted"
         >
           Last updated · {new Date().toLocaleDateString('en-AU', { year: 'numeric', month: 'long', day: 'numeric' })}
         </p>
-        <p className="text-pretty mt-6 text-base leading-relaxed text-ink-muted">
+        <p className="text-pretty mt-6 text-sm leading-relaxed text-ink-muted sm:text-base">
           Keen Accruvance provides AI-assisted trading technology, market tools and educational
           content. Nothing on this website - including any page, tool, signal or automated strategy
           - is financial, investment, legal or tax advice. Please read this Disclaimer together
@@ -93,9 +93,9 @@ export default function DisclaimerPage() {
             <section key={s.n} className="grid gap-3 border-t border-ink/[0.07] py-8 sm:grid-cols-[4.5rem_1fr]">
               <span className="font-mono text-[0.78rem] font-medium text-gold-deep">{s.n}</span>
               <div>
-                <h2 className="text-xl font-semibold text-ink sm:text-2xl">{s.title}</h2>
+                <h2 className="text-lg font-semibold text-ink sm:text-2xl">{s.title}</h2>
                 {s.body.map((p, i) => (
-                  <p key={i} className="mt-3 text-[0.95rem] leading-relaxed text-ink-muted">
+                  <p key={i} className="mt-3 text-sm leading-relaxed sm:text-[0.95rem] text-ink-muted">
                     {p}
                   </p>
                 ))}
@@ -106,7 +106,7 @@ export default function DisclaimerPage() {
 
         <div className="mt-6 rounded-2xl border border-forest/15 bg-mint/50 p-6 sm:p-8">
           <h2 className="text-lg font-semibold text-pine">Trade With Knowledge, Not Guesswork</h2>
-          <p className="mt-2 text-[0.95rem] leading-relaxed text-ink-muted">
+          <p className="mt-2 text-sm leading-relaxed sm:text-[0.95rem] text-ink-muted">
             If any part of this Disclaimer is unclear, or you would like to understand a risk in
             more detail, please read our full{' '}
             <a href="/risk-disclosure" className="font-semibold text-forest underline decoration-forest/30 underline-offset-2">

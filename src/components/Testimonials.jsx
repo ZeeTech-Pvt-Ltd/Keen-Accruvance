@@ -25,7 +25,7 @@ export default function Testimonials() {
         <div className="mt-10 text-center">
           <a
             href="/reviews"
-            className="group inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-[0.92rem] font-semibold text-forest ring-1 ring-inset ring-forest/25 transition-all hover:bg-forest/5 hover:ring-forest/40"
+            className="group inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-[0.8125rem] font-semibold sm:text-[0.92rem] text-forest ring-1 ring-inset ring-forest/25 transition-all hover:bg-forest/5 hover:ring-forest/40"
           >
             Read All Reviews
             <ArrowRight

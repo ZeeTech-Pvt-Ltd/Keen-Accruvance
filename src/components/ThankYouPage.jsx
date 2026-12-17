@@ -68,10 +68,10 @@ export default function ThankYouPage() {
               <Sparkles size={13} className="text-gold-deep" aria-hidden="true" />
               {eyebrow}
             </p>
-            <h1 className="mt-5 text-4xl font-semibold leading-[1.05] text-ink sm:text-[3.25rem]">
+            <h1 className="mt-5 text-3xl font-semibold leading-[1.05] text-ink sm:text-[3.25rem]">
               {title}
             </h1>
-            <p className="text-pretty mx-auto mt-5 max-w-md text-base leading-relaxed text-ink-muted sm:text-lg">
+            <p className="text-pretty mx-auto mt-5 max-w-md text-sm leading-relaxed text-ink-muted sm:text-lg">
               {body}
             </p>
 

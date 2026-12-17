@@ -92,11 +92,11 @@ export default function HowItWorksPage() {
               <Sparkles size={13} className="text-gold-deep" aria-hidden="true" />
               How It Works
             </p>
-            <h1 className="text-balance mt-6 text-4xl font-semibold leading-[1.05] text-ink sm:text-[3.25rem]">
+            <h1 className="text-balance mt-6 text-3xl font-semibold leading-[1.05] text-ink sm:text-[3.25rem]">
               From Sign-Up To{' '}
               <span className="italic text-forest">First Insight In 4 Steps</span>
             </h1>
-            <p className="text-pretty mx-auto mt-5 max-w-xl text-base leading-relaxed text-ink-muted sm:text-lg">
+            <p className="text-pretty mx-auto mt-5 max-w-xl text-sm leading-relaxed text-ink-muted sm:text-lg">
               Four clear steps take you from a new account to insights you understand and
               control. Here is what happens at each stage, and what you need before you start.
             </p>
@@ -117,7 +117,7 @@ export default function HowItWorksPage() {
         <div className="mx-auto max-w-6xl">
           <div className="mx-auto max-w-2xl text-center">
             <p className="eyebrow justify-center text-gold-deep">Four Steps</p>
-            <h2 className="mt-5 text-3xl font-semibold leading-[1.08] text-ink sm:text-4xl">
+            <h2 className="mt-5 text-2xl font-semibold leading-[1.08] text-ink sm:text-4xl">
               A Working Setup, Without The Guesswork
             </h2>
             <p className="text-pretty mx-auto mt-4 max-w-xl leading-relaxed text-ink-muted">
@@ -141,7 +141,7 @@ export default function HowItWorksPage() {
                   <span className="mt-6 text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-forest">
                     {s.label}
                   </span>
-                  <h3 className="mt-2 font-sans text-xl font-semibold text-ink">{s.title}</h3>
+                  <h3 className="mt-2 font-sans text-lg font-semibold sm:text-xl text-ink">{s.title}</h3>
                   <p className="mt-3 flex-1 text-[0.93rem] leading-relaxed text-ink-muted">
                     {s.body}
                   </p>
@@ -181,7 +181,7 @@ export default function HowItWorksPage() {
           <div className="grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
             <div>
               <p className="eyebrow text-gold-deep">Before You Begin</p>
-              <h2 className="mt-5 text-3xl font-semibold leading-[1.08] text-ink sm:text-4xl">
+              <h2 className="mt-5 text-2xl font-semibold leading-[1.08] text-ink sm:text-4xl">
                 What To Have Ready
               </h2>
               <p className="mt-5 max-w-md leading-relaxed text-ink-muted">
@@ -220,7 +220,7 @@ export default function HowItWorksPage() {
         <div className="wrap relative">
           <div className="mx-auto max-w-2xl text-center">
             <p className="eyebrow justify-center text-mint">Inside The Platform</p>
-            <h2 className="mt-5 text-3xl font-semibold leading-[1.08] text-white sm:text-4xl">
+            <h2 className="mt-5 text-2xl font-semibold leading-[1.08] text-white sm:text-4xl">
               What You See After You Sign Up
             </h2>
             <p className="text-pretty mx-auto mt-4 max-w-xl leading-relaxed text-mint/75">
@@ -252,7 +252,7 @@ export default function HowItWorksPage() {
           <div className="grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
             <div>
               <p className="eyebrow text-gold-deep">Good To Know</p>
-              <h2 className="mt-5 text-3xl font-semibold leading-[1.08] text-ink sm:text-4xl">
+              <h2 className="mt-5 text-2xl font-semibold leading-[1.08] text-ink sm:text-4xl">
                 Questions Before You Start
               </h2>
               <p className="mt-5 max-w-md leading-relaxed text-ink-muted">
@@ -307,7 +307,7 @@ export default function HowItWorksPage() {
           />
           <div className="relative mx-auto max-w-2xl">
             <p className="eyebrow justify-center text-gold">Start Here</p>
-            <h2 className="mt-5 text-3xl font-semibold leading-[1.08] text-white sm:text-4xl">
+            <h2 className="mt-5 text-2xl font-semibold leading-[1.08] text-white sm:text-4xl">
               Ready For Your First Strategy?
             </h2>
             <p className="text-pretty mx-auto mt-4 max-w-xl text-[0.98rem] leading-relaxed text-mint/80">
@@ -317,7 +317,7 @@ export default function HowItWorksPage() {
             <div className="mt-9 flex flex-wrap items-center justify-center gap-3.5">
               <a
                 href="/signup"
-                className="group inline-flex items-center gap-2 rounded-full bg-paper px-7 py-3.5 text-[0.98rem] font-semibold text-pine shadow-[0_18px_35px_-14px_rgba(4,30,23,0.7)] transition-all hover:-translate-y-0.5 hover:bg-mint"
+                className="group inline-flex items-center gap-2 rounded-full bg-paper px-7 py-3.5 text-[0.8125rem] font-semibold sm:text-[0.98rem] text-pine shadow-[0_18px_35px_-14px_rgba(4,30,23,0.7)] transition-all hover:-translate-y-0.5 hover:bg-mint"
               >
                 Create Your Demo Account
                 <ArrowRight

@@ -24,10 +24,11 @@
   --color-gold: #efb85c;
   --color-gold-deep: #cf9a36;
 
-  /* Type - editorial premium: Fraunces serif display + Inter body + IBM Plex Mono labels */
-  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
-  --font-mono: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  /* Type - Inter body, Fraunces display accents, IBM Plex Mono labels.
+     Fonts are self-hosted by next/font; the variables are set on <html>. */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: var(--font-fraunces), Georgia, 'Times New Roman', serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, 'SF Mono', Menlo, monospace;
 
   /* Shadows */
   --shadow-card: 0 1px 2px rgba(16, 24, 23, 0.04), 0 16px 40px -20px rgba(16, 24, 23, 0.18);
@@ -102,7 +103,7 @@
   }
 
   body {
-    @apply bg-cream font-sans text-ink antialiased;
+    @apply bg-cream font-sans text-sm text-ink antialiased sm:text-base;
     text-rendering: optimizeLegibility;
     font-optical-sizing: auto;
   }
@@ -196,11 +197,13 @@
 /*  Scroll reveal                                                       */
 /* ------------------------------------------------------------------ */
 .reveal {
-  opacity: 0;
-  transform: translateY(28px);
   transition:
     opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
     transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.reveal-pending {
+  opacity: 0;
+  transform: translateY(28px);
   will-change: opacity, transform;
 }
 .reveal.is-inview {
@@ -219,7 +222,8 @@
     animation-iteration-count: 1 !important;
     transition-duration: 0.001ms !important;
   }
-  .reveal {
+  .reveal,
+  .reveal-pending {
     opacity: 1;
     transform: none;
   }

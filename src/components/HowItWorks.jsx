@@ -42,7 +42,7 @@ export default function HowItWorks() {
 
                 <Reveal delay={i * 110} className="lg:text-center">
                   <div className="lg:mt-6">
-                    <h3 className="font-sans text-xl font-semibold text-ink">{s.title}</h3>
+                    <h3 className="font-sans text-lg font-semibold sm:text-xl text-ink">{s.title}</h3>
                     <p className="mt-2 text-[0.92rem] leading-relaxed text-ink-muted lg:mx-auto lg:max-w-[15rem]">
                       {s.body}
                     </p>

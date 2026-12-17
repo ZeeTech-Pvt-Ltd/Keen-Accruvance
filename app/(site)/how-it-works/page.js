@@ -2,9 +2,9 @@ import HowItWorksPage from '@/components/HowItWorksPage'
 import { pageMetadata } from '@/metadata'
 
 export const metadata = pageMetadata({
-  title: 'How Keen Accruvance Works - 3 Steps to Your First Strategy',
+  title: 'How Keen Accruvance Works: 4 Steps to Your First Insight',
   description:
-    'From sign-up to strategy in three simple steps. Create your free demo account, configure an AI strategy and manage every trade from one calm dashboard.',
+    'From sign-up to first insight in 4 simple steps. Create your free demo account, verify your identity and explore AI-generated trade ideas. Get started.',
   path: '/how-it-works',
 })
 

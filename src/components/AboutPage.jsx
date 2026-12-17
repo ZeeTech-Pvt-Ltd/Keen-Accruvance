@@ -185,7 +185,7 @@ export default function AboutPage() {
               <Sparkles size={13} className="text-gold-deep" aria-hidden="true" />
               About us
             </p>
-            <h1 className="text-balance mt-7 text-[2.6rem] font-semibold leading-[1.05] text-ink sm:text-[3.25rem] sm:leading-[1.04]">
+            <h1 className="text-balance mt-7 text-[2rem] font-semibold leading-[1.05] text-ink sm:text-[3.25rem] sm:leading-[1.04]">
               A Calmer Way To Trade.
               <br />
               <span className="italic">
@@ -195,7 +195,7 @@ export default function AboutPage() {
                 </span>
               </span>
             </h1>
-            <p className="text-pretty mt-7 max-w-xl text-base leading-relaxed text-ink-muted sm:text-lg">
+            <p className="text-pretty mt-7 max-w-xl text-sm leading-relaxed text-ink-muted sm:text-lg">
               Keen Accruvance pairs capable AI with a clean, human-friendly platform - so
               smarter trading decisions don’t require a finance degree or an obsession with
               the screen.
@@ -231,7 +231,7 @@ export default function AboutPage() {
         <div className="mx-auto grid max-w-5xl gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
           <div>
             <p className="eyebrow text-gold-deep">Our story</p>
-            <h2 className="mt-5 text-3xl font-semibold leading-[1.08] text-ink sm:text-4xl">
+            <h2 className="mt-5 text-2xl font-semibold leading-[1.08] text-ink sm:text-4xl">
               Built For Clarity In A Market That Never Sleeps
             </h2>
           </div>
@@ -262,7 +262,7 @@ export default function AboutPage() {
         <div className="mx-auto max-w-6xl">
           <div className="mx-auto max-w-2xl text-center">
             <p className="eyebrow justify-center text-forest">What we stand on</p>
-            <h2 className="mt-5 text-3xl font-semibold leading-[1.08] text-ink sm:text-4xl">
+            <h2 className="mt-5 text-2xl font-semibold leading-[1.08] text-ink sm:text-4xl">
               Three Ideas Shape Everything We Build
             </h2>
           </div>
@@ -280,7 +280,7 @@ export default function AboutPage() {
                   </span>
                   <span className="font-mono text-[0.72rem] font-medium text-gold-deep">{p.n}</span>
                 </div>
-                <h3 className="mt-6 text-xl font-semibold text-ink">{p.title}</h3>
+                <h3 className="mt-6 text-lg font-semibold sm:text-xl text-ink">{p.title}</h3>
                 <p className="mt-2.5 text-[0.93rem] leading-relaxed text-ink-muted">{p.body}</p>
               </article>
             ))}
@@ -317,7 +317,7 @@ export default function AboutPage() {
           <div className="grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
             <div>
               <p className="eyebrow text-gold-deep">Our principles</p>
-              <h2 className="mt-5 text-3xl font-semibold leading-[1.08] text-ink sm:text-4xl">
+              <h2 className="mt-5 text-2xl font-semibold leading-[1.08] text-ink sm:text-4xl">
                 What Guides Us Every Day
               </h2>
               <p className="mt-5 max-w-md leading-relaxed text-ink-muted">
@@ -351,7 +351,7 @@ export default function AboutPage() {
           />
           <div className="relative mx-auto max-w-2xl">
             <p className="eyebrow justify-center text-gold">Get started</p>
-            <h2 className="mt-5 text-3xl font-semibold leading-[1.08] text-white sm:text-4xl">
+            <h2 className="mt-5 text-2xl font-semibold leading-[1.08] text-white sm:text-4xl">
               Ready For A Calmer Way To Trade?
             </h2>
             <p className="text-pretty mx-auto mt-4 max-w-xl text-[0.98rem] leading-relaxed text-mint/80">
@@ -360,8 +360,10 @@ export default function AboutPage() {
             </p>
             <div className="mt-9 flex flex-wrap items-center justify-center gap-3.5">
               <a
-                href="/signup"
-                className="group inline-flex items-center gap-2 rounded-full bg-paper px-7 py-3.5 text-[0.98rem] font-semibold text-pine shadow-[0_18px_35px_-14px_rgba(4,30,23,0.7)] transition-all hover:-translate-y-0.5 hover:bg-mint"
+                href="https://vectorai360.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group inline-flex items-center gap-2 rounded-full bg-paper px-7 py-3.5 text-[0.8125rem] font-semibold sm:text-[0.98rem] text-pine shadow-[0_18px_35px_-14px_rgba(4,30,23,0.7)] transition-all hover:-translate-y-0.5 hover:bg-mint"
               >
                 Create your demo account
                 <ArrowRight size={17} className="transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true" />

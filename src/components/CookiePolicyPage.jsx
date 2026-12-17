@@ -72,14 +72,14 @@ export default function CookiePolicyPage() {
     <div className="wrap py-12 sm:py-16 lg:py-20">
       <div className="mx-auto max-w-3xl">
         <p className="eyebrow text-forest">Legal</p>
-        <h1 className="mt-5 text-4xl font-semibold leading-[1.05] text-ink sm:text-[3.25rem]">Cookie Policy</h1>
+        <h1 className="mt-5 text-3xl font-semibold leading-[1.05] text-ink sm:text-[3.25rem]">Cookie Policy</h1>
         <p
           suppressHydrationWarning
           className="mt-3 font-mono text-[0.72rem] uppercase tracking-[0.16em] text-ink-muted"
         >
           Last updated · {new Date().toLocaleDateString('en-AU', { year: 'numeric', month: 'long', day: 'numeric' })}
         </p>
-        <p className="text-pretty mt-6 text-base leading-relaxed text-ink-muted">
+        <p className="text-pretty mt-6 text-sm leading-relaxed text-ink-muted sm:text-base">
           Cookies and similar technologies help the Keen Accruvance website work properly, remember
           your preferences and help us understand how visitors use the site. This policy explains
           what they are, why we use them and how you can control them.
@@ -90,9 +90,9 @@ export default function CookiePolicyPage() {
             <section key={s.n} className="grid gap-3 border-t border-ink/[0.07] py-8 sm:grid-cols-[4.5rem_1fr]">
               <span className="font-mono text-[0.78rem] font-medium text-gold-deep">{s.n}</span>
               <div>
-                <h2 className="text-xl font-semibold text-ink sm:text-2xl">{s.title}</h2>
+                <h2 className="text-lg font-semibold text-ink sm:text-2xl">{s.title}</h2>
                 {s.body.map((p, i) => (
-                  <p key={i} className="mt-3 text-[0.95rem] leading-relaxed text-ink-muted">
+                  <p key={i} className="mt-3 text-sm leading-relaxed sm:text-[0.95rem] text-ink-muted">
                     {p}
                   </p>
                 ))}
@@ -103,7 +103,7 @@ export default function CookiePolicyPage() {
 
         <div className="mt-6 rounded-2xl border border-forest/15 bg-mint/50 p-6 sm:p-8">
           <h2 className="text-lg font-semibold text-pine">Questions About Cookies?</h2>
-          <p className="mt-2 text-[0.95rem] leading-relaxed text-ink-muted">
+          <p className="mt-2 text-sm leading-relaxed sm:text-[0.95rem] text-ink-muted">
             If anything in this policy is unclear, or you would like to know more about the cookies
             we use, email{' '}
             <a href="mailto:support@keen-accruvance.com" className="font-semibold text-forest underline decoration-forest/30 underline-offset-2">

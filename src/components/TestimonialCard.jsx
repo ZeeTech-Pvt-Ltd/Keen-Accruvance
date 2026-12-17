@@ -52,7 +52,7 @@ export default function TestimonialCard({ t, className = '' }) {
       />
       <Stars rating={t.rating} />
       <blockquote className="mt-4 flex-1">
-        <p className="text-[0.97rem] leading-relaxed text-ink-muted">“{t.quote}”</p>
+        <p className="text-sm leading-relaxed sm:text-[0.97rem] text-ink-muted">“{t.quote}”</p>
       </blockquote>
       <figcaption className="mt-7 flex items-center gap-3 border-t border-ink/[0.05] pt-5">
         {t.avatar ? (

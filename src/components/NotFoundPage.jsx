@@ -26,10 +26,10 @@ export default function NotFoundPage() {
             404
           </p>
 
-          <h1 className="text-balance mt-2 text-3xl font-semibold leading-[1.08] text-ink sm:text-[3.25rem]">
+          <h1 className="text-balance mt-2 text-2xl font-semibold leading-[1.08] text-ink sm:text-[3.25rem]">
             This Page Has Gone Off The Charts
           </h1>
-          <p className="text-pretty mx-auto mt-4 max-w-md text-base leading-relaxed text-ink-muted sm:text-lg">
+          <p className="text-pretty mx-auto mt-4 max-w-md text-sm leading-relaxed text-ink-muted sm:text-lg">
             The page you’re looking for doesn’t exist, may have moved, or the link is
             out of date. Let’s get you back to solid ground.
           </p>
@@ -38,9 +38,6 @@ export default function NotFoundPage() {
             <Button href="/" arrow>
               <Home size={17} aria-hidden="true" />
               Back to homepage
-            </Button>
-            <Button href="/contact" variant="ghost">
-              Contact support
             </Button>
           </div>
 

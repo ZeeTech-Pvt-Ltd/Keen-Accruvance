@@ -22,7 +22,7 @@ function Item({ q, a, open, onToggle, id }) {
           id={`faq-btn-${id}`}
           className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left"
         >
-          <span className="font-sans text-[1.02rem] font-semibold text-ink">{q}</span>
+          <span className="font-sans text-[0.95rem] font-semibold sm:text-[1.02rem] text-ink">{q}</span>
           <span
             className={`grid size-8 shrink-0 place-items-center rounded-full transition-all duration-300 ${
               open ? 'rotate-45 bg-forest text-white' : 'bg-forest/8 text-forest'
@@ -41,7 +41,7 @@ function Item({ q, a, open, onToggle, id }) {
         }`}
       >
         <div className="overflow-hidden">
-          <p className="px-6 pb-6 text-[0.95rem] leading-relaxed text-ink-muted">{a}</p>
+          <p className="px-6 pb-6 text-sm leading-relaxed sm:text-[0.95rem] text-ink-muted">{a}</p>
         </div>
       </div>
     </div>

@@ -66,7 +66,7 @@ export default function About() {
               </span>
               <div>
                 <p className="eyebrow text-gold-deep">What We Do</p>
-                <h3 className="mt-3 font-sans text-xl font-semibold leading-snug text-ink">
+                <h3 className="mt-3 font-sans text-lg font-semibold sm:text-xl leading-snug text-ink">
                   Your Always-On Market Analyst
                 </h3>
               </div>

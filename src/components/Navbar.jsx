@@ -91,7 +91,7 @@ export default function Navbar() {
               <Link
                 href={l.href}
                 onClick={() => setOpen(false)}
-                className="block rounded-xl px-4 py-3 text-base font-medium text-ink transition-colors hover:bg-forest/5 hover:text-forest"
+                className="block rounded-xl px-4 py-3 text-sm font-medium text-ink transition-colors hover:bg-forest/5 hover:text-forest"
               >
                 {l.label}
               </Link>

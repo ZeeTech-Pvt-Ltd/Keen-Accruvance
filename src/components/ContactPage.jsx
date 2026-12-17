@@ -38,11 +38,11 @@ export default function ContactPage() {
               <Sparkles size={13} className="text-gold-deep" aria-hidden="true" />
               Contact us
             </p>
-            <h1 className="mt-6 text-4xl font-semibold leading-[1.05] text-ink sm:text-[3.25rem]">
+            <h1 className="mt-6 text-3xl font-semibold leading-[1.05] text-ink sm:text-[3.25rem]">
               Talk To A Real Person -{' '}
               <span className="italic text-forest">We Reply Fast.</span>
             </h1>
-            <p className="text-pretty mx-auto mt-5 max-w-xl text-base leading-relaxed text-ink-muted sm:text-lg">
+            <p className="text-pretty mx-auto mt-5 max-w-xl text-sm leading-relaxed text-ink-muted sm:text-lg">
               Questions about your account, the platform or anything in between? Drop us a
               message and a member of the Keen Accruvance team will get straight back to you.
             </p>
@@ -56,7 +56,7 @@ export default function ContactPage() {
           {/* Ways to reach us */}
           <div>
             <p className="eyebrow text-gold-deep">Get in touch</p>
-            <h2 className="mt-5 text-3xl font-semibold leading-[1.08] text-ink sm:text-4xl">
+            <h2 className="mt-5 text-2xl font-semibold leading-[1.08] text-ink sm:text-4xl">
               We’re Here When You Need Us
             </h2>
 
@@ -92,7 +92,7 @@ export default function ContactPage() {
             variant="contact"
             heading="Send us a message"
             badge="Replies in 24h"
-            submitLabel="Send message"
+            submitLabel="Create My Account"
           />
         </div>
       </section>

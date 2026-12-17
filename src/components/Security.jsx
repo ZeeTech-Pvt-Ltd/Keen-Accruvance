@@ -108,10 +108,10 @@ export default function Security() {
                   <Lock size={13} strokeWidth={1.9} aria-hidden="true" />
                   Security &amp; Transparency
                 </p>
-                <h2 className="text-balance mt-5 text-3xl font-bold leading-[1.08] text-white sm:text-4xl lg:text-[2.5rem]">
+                <h2 className="text-balance mt-5 text-2xl font-bold leading-[1.08] text-white sm:text-4xl lg:text-[2.5rem]">
                   Your Trust Comes First
                 </h2>
-                <p className="text-pretty mt-5 max-w-xl text-base leading-relaxed text-mint/80 sm:text-lg">
+                <p className="text-pretty mt-5 max-w-xl text-sm leading-relaxed text-mint/80 sm:text-lg">
                   Your account, data and funds sit behind layered, defence-in-depth
                   protection - engineered in from the first line of code and monitored
                   continuously after.

@@ -54,14 +54,14 @@ export default function Features() {
                   </span>
 
                   <h3
-                    className={`mt-6 font-sans text-xl font-semibold ${
+                    className={`mt-6 font-sans text-lg font-semibold sm:text-xl ${
                       f.featured ? 'text-white' : 'text-ink'
                     }`}
                   >
                     {f.title}
                   </h3>
                   <p
-                    className={`mt-3 text-[0.95rem] leading-relaxed ${
+                    className={`mt-3 text-sm leading-relaxed sm:text-[0.95rem] ${
                       f.featured ? 'text-mint/85' : 'text-ink-muted'
                     }`}
                   >

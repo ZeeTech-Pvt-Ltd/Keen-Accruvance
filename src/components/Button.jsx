@@ -2,9 +2,9 @@ import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
 
 const sizes = {
-  sm: 'h-10 px-5 text-sm gap-1.5',
-  md: 'h-12 px-6 text-[0.95rem] gap-2',
-  lg: 'h-[3.4rem] px-8 text-base gap-2.5',
+  sm: 'h-10 px-5 text-[0.8125rem] gap-1.5 sm:text-sm',
+  md: 'h-12 px-6 text-[0.8125rem] gap-2 sm:text-[0.95rem]',
+  lg: 'h-[3.4rem] px-8 text-[0.8125rem] gap-2.5 sm:text-base',
 }
 
 const variants = {

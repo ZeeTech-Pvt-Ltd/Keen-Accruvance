@@ -20,10 +20,10 @@ export default function FaqPage() {
       <section className="wrap pt-14 sm:pt-16 lg:pt-20">
         <div className="mx-auto max-w-2xl text-center">
           <p className="eyebrow justify-center text-forest">FAQ</p>
-          <h1 className="text-balance mt-6 text-4xl font-semibold leading-[1.05] text-ink sm:text-[3.25rem]">
+          <h1 className="text-balance mt-6 text-3xl font-semibold leading-[1.05] text-ink sm:text-[3.25rem]">
             Frequently Asked Questions
           </h1>
-          <p className="text-pretty mx-auto mt-5 max-w-xl text-base leading-relaxed text-ink-muted sm:text-lg">
+          <p className="text-pretty mx-auto mt-5 max-w-xl text-sm leading-relaxed text-ink-muted sm:text-lg">
             Plain answers to the questions people ask before they start. If yours is not here,
             our team is one message away.
           </p>

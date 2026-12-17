@@ -165,7 +165,7 @@ export default function RiskDisclosurePage() {
           <Sparkles size={13} className="text-gold-deep" aria-hidden="true" />
           Legal
         </p>
-        <h1 className="mt-6 text-4xl font-semibold leading-[1.05] text-ink sm:text-[3.25rem]">
+        <h1 className="mt-6 text-3xl font-semibold leading-[1.05] text-ink sm:text-[3.25rem]">
           Risk Disclosure
         </h1>
         <p
@@ -175,7 +175,7 @@ export default function RiskDisclosurePage() {
           Last updated: {new Date().toLocaleDateString('en-AU', { day: 'numeric', month: 'long', year: 'numeric' })}
         </p>
 
-        <p className="text-pretty mt-8 border-l-2 border-gold-deep/50 pl-5 text-[1.02rem] leading-relaxed text-ink-muted">
+        <p className="text-pretty mt-8 border-l-2 border-gold-deep/50 pl-5 text-sm leading-relaxed sm:text-[1.02rem] text-ink-muted">
           Trading digital assets carries significant risk and may not be suitable for all
           investors. Please take the time to understand the risks set out below before you
           open an account or place a trade.
@@ -191,8 +191,8 @@ export default function RiskDisclosurePage() {
                 {String(i + 1).padStart(2, '0')}
               </p>
               <div>
-                <h2 className="text-xl font-semibold text-ink">{s.title}</h2>
-                <div className="mt-3 space-y-3 text-[0.95rem] leading-relaxed text-ink-muted">
+                <h2 className="text-lg font-semibold sm:text-xl text-ink">{s.title}</h2>
+                <div className="mt-3 space-y-3 text-sm leading-relaxed sm:text-[0.95rem] text-ink-muted">
                   {s.body}
                 </div>
               </div>
@@ -205,7 +205,7 @@ export default function RiskDisclosurePage() {
             <MessageCircle size={19} className="text-forest" aria-hidden="true" />
             Questions About Risk?
           </h2>
-          <p className="mt-3 text-[0.95rem] leading-relaxed text-ink-muted">
+          <p className="mt-3 text-sm leading-relaxed sm:text-[0.95rem] text-ink-muted">
             If any part of this disclosure is unclear, or you would like more detail about a
             product before using it, contact us at{' '}
             <a href="mailto:support@keen-accruvance.com" className="font-medium text-forest underline decoration-forest/30 underline-offset-2 hover:decoration-forest">

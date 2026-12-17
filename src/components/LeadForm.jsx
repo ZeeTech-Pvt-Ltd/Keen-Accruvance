@@ -215,7 +215,7 @@ export default function LeadForm({
       <div className="rounded-[1.7rem] border border-ink/[0.06] bg-paper p-4 shadow-card sm:p-9">
         <form onSubmit={handleSubmit} noValidate>
           <p className="flex items-center justify-between">
-            <span className="font-display text-xl font-semibold text-ink">{heading}</span>
+            <span className="font-display text-lg font-semibold sm:text-xl text-ink">{heading}</span>
             <span className="rounded-full bg-cream-deep px-2.5 py-1 font-mono text-[0.6rem] font-semibold uppercase tracking-[0.14em] text-ink-muted">
               {badge}
             </span>
@@ -319,7 +319,7 @@ export default function LeadForm({
           <button
             type="submit"
             disabled={submitting}
-            className={`group mt-7 inline-flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-forest to-pine px-6 py-3.5 text-[0.98rem] font-semibold text-white shadow-[0_18px_35px_-14px_rgba(8,122,91,0.65)] transition-all hover:-translate-y-0.5 hover:shadow-[0_22px_40px_-14px_rgba(8,122,91,0.75)] disabled:cursor-not-allowed disabled:opacity-70 disabled:hover:translate-y-0 disabled:hover:shadow-[0_18px_35px_-14px_rgba(8,122,91,0.65)]`}
+            className={`group mt-7 inline-flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-forest to-pine px-6 py-3.5 text-[0.8125rem] font-semibold sm:text-[0.98rem] text-white shadow-[0_18px_35px_-14px_rgba(8,122,91,0.65)] transition-all hover:-translate-y-0.5 hover:shadow-[0_22px_40px_-14px_rgba(8,122,91,0.75)] disabled:cursor-not-allowed disabled:opacity-70 disabled:hover:translate-y-0 disabled:hover:shadow-[0_18px_35px_-14px_rgba(8,122,91,0.65)]`}
             aria-busy={submitting}
           >
             {submitting ? 'Submitting…' : submitLabel}

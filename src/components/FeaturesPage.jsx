@@ -91,11 +91,11 @@ export default function FeaturesPage() {
               <Sparkles size={13} className="text-gold-deep" aria-hidden="true" />
               Features
             </p>
-            <h1 className="text-balance mt-6 text-4xl font-semibold leading-[1.05] text-ink sm:text-[3.25rem]">
+            <h1 className="text-balance mt-6 text-3xl font-semibold leading-[1.05] text-ink sm:text-[3.25rem]">
               The Technology Behind{' '}
               <span className="italic text-forest">Keen Accruvance</span>
             </h1>
-            <p className="text-pretty mx-auto mt-5 max-w-xl text-base leading-relaxed text-ink-muted sm:text-lg">
+            <p className="text-pretty mx-auto mt-5 max-w-xl text-sm leading-relaxed text-ink-muted sm:text-lg">
               Intelligence to see the market clearly, automation to act on your rules, and
               security to keep it all protected. Here is how each piece works.
             </p>
@@ -147,14 +147,14 @@ export default function FeaturesPage() {
                       </span>
                     </div>
                     <h2
-                      className={`mt-6 font-sans text-2xl font-semibold sm:text-3xl ${
+                      className={`mt-6 font-sans text-xl font-semibold sm:text-3xl ${
                         f.featured ? 'text-white' : 'text-ink'
                       }`}
                     >
                       {f.title}
                     </h2>
                     <p
-                      className={`mt-4 text-[0.95rem] leading-relaxed sm:text-base ${
+                      className={`mt-4 text-sm leading-relaxed sm:text-base ${
                         f.featured ? 'text-mint/85' : 'text-ink-muted'
                       }`}
                     >
@@ -202,7 +202,7 @@ export default function FeaturesPage() {
         <div className="mx-auto max-w-6xl">
           <div className="mx-auto max-w-2xl text-center">
             <p className="eyebrow justify-center text-gold-deep">Also Included</p>
-            <h2 className="mt-5 text-3xl font-semibold leading-[1.08] text-ink sm:text-4xl">
+            <h2 className="mt-5 text-2xl font-semibold leading-[1.08] text-ink sm:text-4xl">
               More Of What You Get
             </h2>
             <p className="text-pretty mx-auto mt-4 max-w-xl leading-relaxed text-ink-muted">
@@ -241,7 +241,7 @@ export default function FeaturesPage() {
         <div className="wrap relative">
           <div className="mx-auto max-w-2xl text-center">
             <p className="eyebrow justify-center text-mint">The Whole Picture</p>
-            <h2 className="mt-5 text-3xl font-semibold leading-[1.08] text-white sm:text-4xl">
+            <h2 className="mt-5 text-2xl font-semibold leading-[1.08] text-white sm:text-4xl">
               How The Pieces Fit Together
             </h2>
             <p className="text-pretty mx-auto mt-4 max-w-xl leading-relaxed text-mint/75">
@@ -279,7 +279,7 @@ export default function FeaturesPage() {
           />
           <div className="relative mx-auto max-w-2xl">
             <p className="eyebrow justify-center text-gold">Try It Yourself</p>
-            <h2 className="mt-5 text-3xl font-semibold leading-[1.08] text-white sm:text-4xl">
+            <h2 className="mt-5 text-2xl font-semibold leading-[1.08] text-white sm:text-4xl">
               See Every Feature On Your Own Screen
             </h2>
             <p className="text-pretty mx-auto mt-4 max-w-xl text-[0.98rem] leading-relaxed text-mint/80">
@@ -289,7 +289,7 @@ export default function FeaturesPage() {
             <div className="mt-9 flex flex-wrap items-center justify-center gap-3.5">
               <a
                 href="/signup"
-                className="group inline-flex items-center gap-2 rounded-full bg-paper px-7 py-3.5 text-[0.98rem] font-semibold text-pine shadow-[0_18px_35px_-14px_rgba(4,30,23,0.7)] transition-all hover:-translate-y-0.5 hover:bg-mint"
+                className="group inline-flex items-center gap-2 rounded-full bg-paper px-7 py-3.5 text-[0.8125rem] font-semibold sm:text-[0.98rem] text-pine shadow-[0_18px_35px_-14px_rgba(4,30,23,0.7)] transition-all hover:-translate-y-0.5 hover:bg-mint"
               >
                 Create Your Demo Account
                 <ArrowRight
@@ -300,7 +300,7 @@ export default function FeaturesPage() {
               </a>
               <a
                 href="/how-it-works"
-                className="inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-[0.98rem] font-semibold text-white ring-1 ring-inset ring-white/25 transition-all hover:bg-white/10 hover:ring-white/40"
+                className="inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-[0.8125rem] font-semibold sm:text-[0.98rem] text-white ring-1 ring-inset ring-white/25 transition-all hover:bg-white/10 hover:ring-white/40"
               >
                 See How It Works
               </a>

@@ -27,7 +27,7 @@ export default function SectionHeading({
         </p>
       )}
       <h2
-        className={`text-balance mt-5 text-[1.85rem] font-semibold leading-[1.06] sm:text-4xl sm:leading-[1.03] lg:text-[2.5rem] ${
+        className={`text-balance mt-5 text-[1.5rem] font-semibold leading-[1.06] sm:text-4xl sm:leading-[1.03] lg:text-[2.5rem] ${
           dark ? 'text-white' : 'text-ink'
         } ${titleClassName}`}
       >
@@ -35,7 +35,7 @@ export default function SectionHeading({
       </h2>
       {lead && (
         <p
-          className={`text-pretty mt-5 text-base leading-relaxed sm:text-lg ${
+          className={`text-pretty mt-5 text-sm leading-relaxed sm:text-lg ${
             dark ? 'text-mint/75' : 'text-ink-muted'
           } ${center ? 'mx-auto max-w-2xl' : 'max-w-2xl'}`}
         >

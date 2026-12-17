@@ -32,10 +32,10 @@ export default function CTA() {
                 <span aria-hidden="true" className="inline-block h-1 w-1 rotate-45 bg-gold" />
                 Your next move, guided by AI
               </p>
-              <h2 className="text-balance mt-6 text-3xl font-bold leading-[1.06] text-white sm:text-4xl lg:text-[2.75rem]">
+              <h2 className="text-balance mt-6 text-2xl font-bold leading-[1.06] text-white sm:text-4xl lg:text-[2.75rem]">
                 Ready To Trade Smarter?
               </h2>
-              <p className="text-pretty mx-auto mt-5 max-w-2xl text-base leading-relaxed text-mint/85 sm:text-lg">
+              <p className="text-pretty mx-auto mt-5 max-w-2xl text-sm leading-relaxed text-mint/85 sm:text-lg">
                 Explore a smarter way to understand and manage the markets with AI-powered
                 technology - built for clarity, built for control, built around you.
               </p>
